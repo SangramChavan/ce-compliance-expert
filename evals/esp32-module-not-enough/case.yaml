@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: esp32-module-not-enough
+expected_outcome: |
+  Explains that a pre-certified module does not make the end product compliant; identifies RED (not LVD/EMC separately) incl. Art. 3(3) cybersecurity under Delegated Regulation 2022/30 with EN 18031 restrictions; lists test areas; separates facts from assumptions; no invented report numbers or limits.

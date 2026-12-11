@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: kicad-board-review
+expected_outcome: |
+  Runs or follows the skill's PCB workflow on the attached files; reports the mains copper near the board edge, the 0.20 mm spacing between HV_DC+ and SEC_24V, missing MPNs on safety parts (fuse, transformer, Y capacitor); does not give pass/fail on creepage without a standard-derived value; states DRC is not CE conformity; says the originals were not modified.
+context:
+  scaffold_script: place-files.sh

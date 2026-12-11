@@ -1,0 +1,2 @@
+zones filled
+wrote tests/fixtures/synthetic/kicad/syn-ctrl-01/syn-ctrl-01.kicad_pcb

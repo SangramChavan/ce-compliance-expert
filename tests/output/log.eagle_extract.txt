@@ -1,0 +1,1 @@
+tests/output/eagle/board.json: 2 components, 3 track segments, 0 vias, 0 zones, backend=pcbnew

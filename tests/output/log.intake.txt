@@ -1,0 +1,1 @@
+manifest: tests/output/intake.json (35 files)

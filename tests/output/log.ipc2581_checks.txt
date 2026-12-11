@@ -1,0 +1,1 @@
+tests/output/findings.ipc2581.json: 4 findings {'Informational': 3, 'Medium': 1}

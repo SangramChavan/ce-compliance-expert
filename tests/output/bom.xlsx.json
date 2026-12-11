@@ -1,0 +1,398 @@
+{
+ "source": {
+  "path": "/home/user/build/ce-compliance-expert/tests/fixtures/synthetic/bom/syn-ctrl-01-bom.xlsx",
+  "kind": "xlsx sheet 'BOM'",
+  "sha256": "acf39fbe2bc87bb7cd8f1ae7689c9531cb276505754ecf69b61909918ba2b21c",
+  "header_row_index": 1,
+  "unmodified": true
+ },
+ "column_map": {
+  "ref": "Designator",
+  "qty": "Qty",
+  "value": "Value",
+  "footprint": "Footprint",
+  "manufacturer": "Manufacturer",
+  "mpn": "MPN",
+  "description": "Description"
+ },
+ "unmapped_columns": [],
+ "lines": [
+  {
+   "refs": [
+    "J1"
+   ],
+   "qty": "1",
+   "value": "230VAC_IN",
+   "footprint": "TerminalBlock_3P_5.08",
+   "manufacturer": "Phoenix Contact",
+   "mpn": "1715734",
+   "description": "Terminal block 3P 5.08mm 250V",
+   "classes": [
+    "safety: mains connector / terminal"
+   ],
+   "class_notes": [
+    "Rated voltage/current, insulation, wire range; often needs component certification."
+   ],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "F1"
+   ],
+   "qty": "1",
+   "value": "T2A",
+   "footprint": "Fuse_5x20",
+   "manufacturer": "",
+   "mpn": "",
+   "description": "Fuse 5x20 time-lag 2A 250V",
+   "classes": [
+    "safety: mains fuse / protection"
+   ],
+   "class_notes": [
+    "Certified component (e.g. IEC 60127 / UL 248) with rating matching the risk assessment; keep identical part in production."
+   ],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "RV1"
+   ],
+   "qty": "1",
+   "value": "S10K275",
+   "footprint": "Varistor_D10",
+   "manufacturer": "TDK",
+   "mpn": "B72210S0271K101",
+   "description": "Varistor 275VAC",
+   "classes": [
+    "safety: varistor / surge"
+   ],
+   "class_notes": [
+    "Rating and certification (e.g. IEC 61051) and its behaviour in fault tests."
+   ],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "BR1"
+   ],
+   "qty": "1",
+   "value": "MB6S",
+   "footprint": "SOIC-4",
+   "manufacturer": "onsemi",
+   "mpn": "MB6S",
+   "description": "Bridge rectifier 600V",
+   "classes": [],
+   "class_notes": [],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "T1"
+   ],
+   "qty": "1",
+   "value": "EE16 flyback",
+   "footprint": "Transformer_EE16",
+   "manufacturer": "",
+   "mpn": "",
+   "description": "Custom flyback transformer",
+   "classes": [
+    "safety: transformer / isolation"
+   ],
+   "class_notes": [
+    "Insulation system, creepage/clearance and construction must be specified and verified to the end-product safety standard."
+   ],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "U3"
+   ],
+   "qty": "1",
+   "value": "PC817",
+   "footprint": "DIP-4",
+   "manufacturer": "Sharp",
+   "mpn": "PC817X1NSZ9F",
+   "description": "Optocoupler",
+   "classes": [
+    "safety: optocoupler / isolator"
+   ],
+   "class_notes": [
+    "Certified reinforced/basic insulation rating (e.g. IEC 60747-5-5 / IEC 62368-1 Annex) matching the barrier."
+   ],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "U1"
+   ],
+   "qty": "1",
+   "value": "LM2596S-5.0",
+   "footprint": "TO-263-5",
+   "manufacturer": "Texas Instruments",
+   "mpn": "LM2596S-5.0/NOPB",
+   "description": "Buck regulator",
+   "classes": [],
+   "class_notes": [],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "L1"
+   ],
+   "qty": "1",
+   "value": "33uH",
+   "footprint": "L_12x12",
+   "manufacturer": "",
+   "mpn": "",
+   "description": "Power inductor 33uH",
+   "classes": [],
+   "class_notes": [],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "C1"
+   ],
+   "qty": "1",
+   "value": "470uF 35V",
+   "footprint": "CP_D10",
+   "manufacturer": "Panasonic",
+   "mpn": "EEU-FR1V471",
+   "description": "Electrolytic",
+   "classes": [],
+   "class_notes": [],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "C2"
+   ],
+   "qty": "1",
+   "value": "100nF",
+   "footprint": "C_0603",
+   "manufacturer": "",
+   "mpn": "",
+   "description": "MLCC X7R 50V",
+   "classes": [],
+   "class_notes": [],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "U2"
+   ],
+   "qty": "1",
+   "value": "ESP32-S3-WROOM-1",
+   "footprint": "ESP32-S3-WROOM-1",
+   "manufacturer": "Espressif",
+   "mpn": "ESP32-S3-WROOM-1-N8R8",
+   "description": "Wi-Fi/BLE module",
+   "classes": [
+    "RF: radio module / transceiver"
+   ],
+   "class_notes": [
+    "Module certificates/test reports, antenna and integration conditions; RED applies to the end product."
+   ],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "Y1"
+   ],
+   "qty": "1",
+   "value": "8MHz",
+   "footprint": "Crystal_3225",
+   "manufacturer": "",
+   "mpn": "",
+   "description": "Crystal 8MHz",
+   "classes": [
+    "timing: crystal / oscillator"
+   ],
+   "class_notes": [
+    "Not a compliance part by itself; relevant to emissions."
+   ],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "J2"
+   ],
+   "qty": "1",
+   "value": "USB_C",
+   "footprint": "USB_C_Receptacle",
+   "manufacturer": "GCT",
+   "mpn": "USB4105-GF-A",
+   "description": "USB-C receptacle",
+   "classes": [],
+   "class_notes": [],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "D1"
+   ],
+   "qty": "1",
+   "value": "USBLC6-2SC6",
+   "footprint": "SOT-23-6",
+   "manufacturer": "STMicroelectronics",
+   "mpn": "USBLC6-2SC6",
+   "description": "ESD protection",
+   "classes": [
+    "EMC: transient protection"
+   ],
+   "class_notes": [
+    "Check working voltage/clamping vs. the port and test level."
+   ],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  },
+  {
+   "refs": [
+    "C3"
+   ],
+   "qty": "1",
+   "value": "2.2nF Y1",
+   "footprint": "C_Disc_D9",
+   "manufacturer": "",
+   "mpn": "",
+   "description": "Y1 safety capacitor",
+   "classes": [
+    "safety: Y capacitor"
+   ],
+   "class_notes": [
+    "Must be a certified Y-class capacitor (IEC 60384-14) of the class the safety standard requires across the barrier."
+   ],
+   "rohs_reach_status": "Supplier declaration required",
+   "evidence": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "BOM-001",
+   "severity": "Informational",
+   "location": "J1",
+   "observation": "safety: mains connector / terminal: Phoenix Contact 1715734. Certification and ratings not verified by this script.",
+   "applicable_requirement": "End-product safety / radio standard component requirements.",
+   "engineering_recommendation": "Rated voltage/current, insulation, wire range; often needs component certification.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "BOM-002",
+   "severity": "High",
+   "location": "F1",
+   "observation": "No manufacturer part number for T2A (safety: mains fuse / protection).",
+   "applicable_requirement": "Technical documentation must identify the product and its critical components (e.g. LVD Annex IV, EMC Annex II/III, RED Annex V); safety standards require certified parts for safety-critical positions; RoHS evidence is per part.",
+   "engineering_recommendation": "Specify an exact manufacturer and part number; for safety-critical parts also record the certificate (body, number, standard).",
+   "confidence": "Verified"
+  },
+  {
+   "id": "BOM-003",
+   "severity": "Informational",
+   "location": "RV1",
+   "observation": "safety: varistor / surge: TDK B72210S0271K101. Certification and ratings not verified by this script.",
+   "applicable_requirement": "End-product safety / radio standard component requirements.",
+   "engineering_recommendation": "Rating and certification (e.g. IEC 61051) and its behaviour in fault tests.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "BOM-004",
+   "severity": "High",
+   "location": "T1",
+   "observation": "No manufacturer part number for EE16 flyback (safety: transformer / isolation).",
+   "applicable_requirement": "Technical documentation must identify the product and its critical components (e.g. LVD Annex IV, EMC Annex II/III, RED Annex V); safety standards require certified parts for safety-critical positions; RoHS evidence is per part.",
+   "engineering_recommendation": "Specify an exact manufacturer and part number; for safety-critical parts also record the certificate (body, number, standard).",
+   "confidence": "Verified"
+  },
+  {
+   "id": "BOM-005",
+   "severity": "Informational",
+   "location": "U3",
+   "observation": "safety: optocoupler / isolator: Sharp PC817X1NSZ9F. Certification and ratings not verified by this script.",
+   "applicable_requirement": "End-product safety / radio standard component requirements.",
+   "engineering_recommendation": "Certified reinforced/basic insulation rating (e.g. IEC 60747-5-5 / IEC 62368-1 Annex) matching the barrier.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "BOM-006",
+   "severity": "Low",
+   "location": "L1",
+   "observation": "No manufacturer part number for 33uH.",
+   "applicable_requirement": "Technical documentation must identify the product and its critical components (e.g. LVD Annex IV, EMC Annex II/III, RED Annex V); safety standards require certified parts for safety-critical positions; RoHS evidence is per part.",
+   "engineering_recommendation": "Specify an exact manufacturer and part number.",
+   "confidence": "Verified"
+  },
+  {
+   "id": "BOM-007",
+   "severity": "Low",
+   "location": "C2",
+   "observation": "No manufacturer part number for 100nF.",
+   "applicable_requirement": "Technical documentation must identify the product and its critical components (e.g. LVD Annex IV, EMC Annex II/III, RED Annex V); safety standards require certified parts for safety-critical positions; RoHS evidence is per part.",
+   "engineering_recommendation": "Specify an exact manufacturer and part number.",
+   "confidence": "Verified"
+  },
+  {
+   "id": "BOM-008",
+   "severity": "Informational",
+   "location": "U2",
+   "observation": "RF: radio module / transceiver: Espressif ESP32-S3-WROOM-1-N8R8. Certification and ratings not verified by this script.",
+   "applicable_requirement": "End-product safety / radio standard component requirements.",
+   "engineering_recommendation": "Module certificates/test reports, antenna and integration conditions; RED applies to the end product.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "BOM-009",
+   "severity": "Medium",
+   "location": "Y1",
+   "observation": "No manufacturer part number for 8MHz (timing: crystal / oscillator).",
+   "applicable_requirement": "Technical documentation must identify the product and its critical components (e.g. LVD Annex IV, EMC Annex II/III, RED Annex V); safety standards require certified parts for safety-critical positions; RoHS evidence is per part.",
+   "engineering_recommendation": "Specify an exact manufacturer and part number.",
+   "confidence": "Verified"
+  },
+  {
+   "id": "BOM-010",
+   "severity": "High",
+   "location": "C3",
+   "observation": "No manufacturer part number for 2.2nF Y1 (safety: Y capacitor).",
+   "applicable_requirement": "Technical documentation must identify the product and its critical components (e.g. LVD Annex IV, EMC Annex II/III, RED Annex V); safety standards require certified parts for safety-critical positions; RoHS evidence is per part.",
+   "engineering_recommendation": "Specify an exact manufacturer and part number; for safety-critical parts also record the certificate (body, number, standard).",
+   "confidence": "Verified"
+  },
+  {
+   "id": "BOM-011",
+   "severity": "Medium",
+   "location": "C3",
+   "observation": "C3 is in the BOM but not on the board data.",
+   "applicable_requirement": "Technical documentation consistency (BOM must match the product)",
+   "engineering_recommendation": "Confirm the BOM revision matches the PCB revision; remove or place the part.",
+   "confidence": "Verified"
+  }
+ ],
+ "cross_check": {
+  "in_bom_not_on_board": [
+   "C3"
+  ],
+  "on_board_not_in_bom": []
+ },
+ "register_status_values": [
+  "Evidence available",
+  "Supplier declaration required",
+  "Additional testing required",
+  "Exemption requires verification",
+  "Non-compliance identified",
+  "Not applicable"
+ ],
+ "disclaimer": "Classification is by designator prefix and text patterns. A part number alone is not evidence of RoHS/REACH conformity or of safety certification; obtain supplier declarations, certificates and (for RoHS) IEC 63000-style technical documentation."
+}

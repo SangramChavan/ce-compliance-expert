@@ -1,0 +1,369 @@
+{
+  "upload_dir": "/home/user/build/ce-compliance-expert/tests/fixtures/synthetic",
+  "files": [
+    {
+      "path": "ipc2581/SYNTHETIC_README.txt",
+      "bytes": 162,
+      "sha256": "935c68f99427c7527230e94439bb4387fb03e4b5d4ac07d63388e054c4987344",
+      "detected": "other",
+      "description": "Unrecognised",
+      "parse_route": "ask the user what it is",
+      "route_status": "unsupported"
+    },
+    {
+      "path": "ipc2581/syn-2581-01.xml",
+      "bytes": 3563,
+      "sha256": "6a7047b9e0b85bbc26aaee4cc3d464786a71ead3195ec007197aa5620220198a",
+      "detected": "ipc2581",
+      "description": "IPC-2581 XML",
+      "parse_route": "scripts/ipc2581_extract.py",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "kicad/syn-sch-01/SYNTHETIC_README.txt",
+      "bytes": 84,
+      "sha256": "66b8fdc493aa01aa7f633d6305c88b6eccb7ae6c737745d0a215b16c4bfc67ef",
+      "detected": "other",
+      "description": "Unrecognised",
+      "parse_route": "ask the user what it is",
+      "route_status": "unsupported"
+    },
+    {
+      "path": "kicad/syn-sch-01/syn-sch-01.kicad_sch",
+      "bytes": 4455,
+      "sha256": "63ec30dd988784ec7c6bc7fcaad7b79d26428259e42b0c5a68e0926bcdfbdc44",
+      "detected": "kicad_sch",
+      "description": "KiCad schematic",
+      "parse_route": "scripts/sch_extract.py (kicad-cli netlist export + parser)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "kicad/syn-ctrl-01/SYNTHETIC_README.txt",
+      "bytes": 136,
+      "sha256": "98ecba5e3572c541ad154441d7454f9f4195218bf2e93b0f44d4200a4167bf2d",
+      "detected": "other",
+      "description": "Unrecognised",
+      "parse_route": "ask the user what it is",
+      "route_status": "unsupported"
+    },
+    {
+      "path": "kicad/syn-ctrl-01/syn-ctrl-01.kicad_pcb",
+      "bytes": 21030,
+      "sha256": "f7bcc9676f92784e105280e5457d2388c0c8104406cc62c8ceea1a00af86ac77",
+      "detected": "kicad_pcb",
+      "description": "KiCad board",
+      "parse_route": "scripts/kicad_extract.py (pcbnew or kiutils); kicad-cli exports; scripts/run_drc.py",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "kicad/syn-ctrl-01/syn-ctrl-01.kicad_prl",
+      "bytes": 1174,
+      "sha256": "896cd8a0ee9daff722d5e8eac54b1c97354dc19cfdc89d7530134b04b7d5af1d",
+      "detected": "other",
+      "description": "Unrecognised",
+      "parse_route": "ask the user what it is",
+      "route_status": "unsupported"
+    },
+    {
+      "path": "kicad/syn-ctrl-01/syn-ctrl-01.kicad_pro",
+      "bytes": 106,
+      "sha256": "061ad800cfaf4b716477f496dafcdcea46c7daf6de561e353d59250f68ea1ce8",
+      "detected": "kicad_pro",
+      "description": "KiCad project",
+      "parse_route": "context only (net classes, rules)",
+      "route_status": "read"
+    },
+    {
+      "path": "eagle/SYNTHETIC_README.txt",
+      "bytes": 145,
+      "sha256": "c0b4531a80afeee967502f3d4d81d6eb73cc7ae7567c6dae1dfa2b6a2a75849c",
+      "detected": "other",
+      "description": "Unrecognised",
+      "parse_route": "ask the user what it is",
+      "route_status": "unsupported"
+    },
+    {
+      "path": "eagle/syn-eagle-01.brd",
+      "bytes": 2919,
+      "sha256": "46a05f3421d0970efd5c4e41e67d6b6561e34d72143374b27e794499f3c4d2a9",
+      "detected": "eagle_xml_brd",
+      "description": "EAGLE board (XML, v6+)",
+      "parse_route": "scripts/convert_native.py --plugin EAGLE -> .kicad_pcb",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-no-x2/SYNTHETIC_README.txt",
+      "bytes": 151,
+      "sha256": "879b987b2fe17d6f9c7c0bef96ad24876b113b8643ec31ec8e23b265f41910bd",
+      "detected": "other",
+      "description": "Unrecognised",
+      "parse_route": "ask the user what it is",
+      "route_status": "unsupported"
+    },
+    {
+      "path": "fab-no-x2/syn-ctrl-01.ipc",
+      "bytes": 3377,
+      "sha256": "84d575b6c6f70beee939f11d79e992bb6961505265885f18b45be766d7e89883",
+      "detected": "ipc356",
+      "description": "IPC-D-356 netlist",
+      "parse_route": "scripts/ipc356_extract.py",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-no-x2/gerber/syn-ctrl-01-B_Cu.gbl",
+      "bytes": 1569,
+      "sha256": "be7db3cbc46ce0b5eca0236ee93fe140c444a745e679026400bf99d3a224e501",
+      "detected": "gerber",
+      "description": "Gerber RS-274X / X2",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara; pygerber cross-check)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-no-x2/gerber/syn-ctrl-01-Edge_Cuts.gm1",
+      "bytes": 686,
+      "sha256": "6057185983bf32e94c2f0a62f1e82ad0aaae0e0086074d81aa7872c2e9a7365f",
+      "detected": "gerber",
+      "description": "Gerber RS-274X / X2",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara; pygerber cross-check)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-no-x2/gerber/syn-ctrl-01-F_Cu.gtl",
+      "bytes": 4174,
+      "sha256": "e837e8ef83c8dd6a616990dcc7576d487f2dcc5326c195662f4ec3249bf6136c",
+      "detected": "gerber",
+      "description": "Gerber RS-274X / X2",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara; pygerber cross-check)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-no-x2/gerber/syn-ctrl-01-job.gbrjob",
+      "bytes": 1838,
+      "sha256": "7683409d7b63155fb2edc2bef06e28d1f01589f8db1d199404993e0c04cc93d0",
+      "detected": "gerber_job",
+      "description": "Gerber X2 job file (.gbrjob, JSON)",
+      "parse_route": "scripts/gerber_inventory.py reads stack-up/thickness",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-no-x2/gerber/syn-ctrl-01.drl",
+      "bytes": 550,
+      "sha256": "246926225476328023153553f33942f07cb17b342fe3f706ae84ed789a93c360",
+      "detected": "excellon",
+      "description": "Excellon NC drill",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "bom/SYNTHETIC_README.txt",
+      "bytes": 433,
+      "sha256": "7ee476aa2ae76565258931a2e12c9cca188bb84f5ba24180f19220d20a9c328c",
+      "detected": "other",
+      "description": "Unrecognised",
+      "parse_route": "ask the user what it is",
+      "route_status": "unsupported"
+    },
+    {
+      "path": "bom/syn-ctrl-01-bom.csv",
+      "bytes": 1103,
+      "sha256": "18316d9a4bc9c137425003e8b3929d7ca92c0440faba0d10010985a99b9451db",
+      "detected": "bom",
+      "description": "BOM (CSV/XLSX)",
+      "parse_route": "scripts/bom_check.py",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "bom/syn-ctrl-01-bom.xlsx",
+      "bytes": 5892,
+      "sha256": "acf39fbe2bc87bb7cd8f1ae7689c9531cb276505754ecf69b61909918ba2b21c",
+      "detected": "bom",
+      "description": "BOM (CSV/XLSX)",
+      "parse_route": "scripts/bom_check.py",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "bom/syn-evidence.csv",
+      "bytes": 258,
+      "sha256": "241b6a43c0edd924c64fdceb68fde5a048fa3d85e110c3969de43de896bdc2dc",
+      "detected": "bom",
+      "description": "BOM (CSV/XLSX)",
+      "parse_route": "scripts/bom_check.py",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "pdf/SYNTHETIC_README.txt",
+      "bytes": 366,
+      "sha256": "8bb871555e1ddc85f19ed7785227ae45a3fb7ddf84bf561bad48d867d0204d84",
+      "detected": "other",
+      "description": "Unrecognised",
+      "parse_route": "ask the user what it is",
+      "route_status": "unsupported"
+    },
+    {
+      "path": "pdf/syn-sch-01-schematic.pdf",
+      "bytes": 22517,
+      "sha256": "fc365401d99778760b184973d0c7dd8fcd6cb272646ba1c610a63c26e56086e7",
+      "detected": "pdf",
+      "description": "PDF (schematic, datasheet, test report)",
+      "parse_route": "pdftotext text extraction + visual reading; no netlist from PDF",
+      "route_status": "tested-text",
+      "pdf_inventory": {
+        "text_extracted": true,
+        "pages": 1,
+        "characters": 1696,
+        "refdes_like_tokens": [
+          "J1",
+          "R1"
+        ],
+        "note": "Text only. Connectivity is NOT derived from PDF; review the drawing visually and ask for a netlist."
+      }
+    },
+    {
+      "path": "fab-from-kicad/SYNTHETIC_README.txt",
+      "bytes": 138,
+      "sha256": "356eb824db68885385e78352609de9387098e9250485d9ec61875d956ff50cc5",
+      "detected": "other",
+      "description": "Unrecognised",
+      "parse_route": "ask the user what it is",
+      "route_status": "unsupported"
+    },
+    {
+      "path": "fab-from-kicad/syn-ctrl-01-pos.csv",
+      "bytes": 1096,
+      "sha256": "c14ae77be1044005db684e6536b65ce7e712b2c5aaa57250246230e1ac863d2f",
+      "detected": "pnp",
+      "description": "Pick-and-place / position file",
+      "parse_route": "scripts/bom_check.py --pnp (cross-check refs)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-from-kicad/syn-ctrl-01.ipc",
+      "bytes": 3377,
+      "sha256": "84d575b6c6f70beee939f11d79e992bb6961505265885f18b45be766d7e89883",
+      "detected": "ipc356",
+      "description": "IPC-D-356 netlist",
+      "parse_route": "scripts/ipc356_extract.py",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-from-kicad/syn-ctrl-01.step",
+      "bytes": 70927,
+      "sha256": "09f5dcc86e785ef68893b36fc01a732869296adf889486f5c0dc757d86e2c0b8",
+      "detected": "step",
+      "description": "STEP 3D model",
+      "parse_route": "header/entity inventory only (scripts/file_intake.py); no geometry analysis",
+      "route_status": "tested-inventory",
+      "step_inventory": {
+        "entities_total": 1404,
+        "top_entities": [
+          [
+            "CARTESIAN_POINT",
+            316
+          ],
+          [
+            "DIRECTION",
+            173
+          ],
+          [
+            "",
+            121
+          ],
+          [
+            "LINE",
+            91
+          ],
+          [
+            "VECTOR",
+            91
+          ],
+          [
+            "ORIENTED_EDGE",
+            90
+          ],
+          [
+            "PCURVE",
+            90
+          ],
+          [
+            "DEFINITIONAL_REPRESENTATION",
+            90
+          ]
+        ],
+        "has_solids": true
+      }
+    },
+    {
+      "path": "fab-from-kicad/gerber/syn-ctrl-01-B_Cu.gbl",
+      "bytes": 1829,
+      "sha256": "83e26c4c647e893b64cb6719b569180b7a4c6edf8b16b1cf826bbcbefa388ba9",
+      "detected": "gerber",
+      "description": "Gerber RS-274X / X2",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara; pygerber cross-check)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-from-kicad/gerber/syn-ctrl-01-B_Mask.gbs",
+      "bytes": 887,
+      "sha256": "6fef1c9ba9d43af3098e9cd502f4f29333572b3801276b5713537bf99cf2af35",
+      "detected": "gerber",
+      "description": "Gerber RS-274X / X2",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara; pygerber cross-check)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-from-kicad/gerber/syn-ctrl-01-Edge_Cuts.gm1",
+      "bytes": 644,
+      "sha256": "9200db742b989138ac15516912014a2c31a7162c43545a2086c6e3552499aa1c",
+      "detected": "gerber",
+      "description": "Gerber RS-274X / X2",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara; pygerber cross-check)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-from-kicad/gerber/syn-ctrl-01-F_Cu.gtl",
+      "bytes": 5361,
+      "sha256": "c8e8667406a4b3c39927699e1c44fab67a53c9a828b3e251f1a771a205e2d984",
+      "detected": "gerber",
+      "description": "Gerber RS-274X / X2",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara; pygerber cross-check)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-from-kicad/gerber/syn-ctrl-01-F_Mask.gts",
+      "bytes": 2218,
+      "sha256": "fed9e6d7ede3df653d02ccf18d5029cdd55da3219c7d07a6f8c54ffe4011452f",
+      "detected": "gerber",
+      "description": "Gerber RS-274X / X2",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara; pygerber cross-check)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-from-kicad/gerber/syn-ctrl-01-F_Silkscreen.gto",
+      "bytes": 79752,
+      "sha256": "38b7fd06334c9183965db73d750e426206843efcafcfd6ea7067d740fb2a8cd7",
+      "detected": "gerber",
+      "description": "Gerber RS-274X / X2",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara; pygerber cross-check)",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-from-kicad/gerber/syn-ctrl-01-job.gbrjob",
+      "bytes": 2218,
+      "sha256": "6ced39be96c5bceba271fd6aa0335002d37348bc06178e639493e46e22c4c026",
+      "detected": "gerber_job",
+      "description": "Gerber X2 job file (.gbrjob, JSON)",
+      "parse_route": "scripts/gerber_inventory.py reads stack-up/thickness",
+      "route_status": "tested-synthetic"
+    },
+    {
+      "path": "fab-from-kicad/gerber/syn-ctrl-01.drl",
+      "bytes": 550,
+      "sha256": "3f274897ef62ecfa213f686ab0fd1d210e3d6694ec966a2f13876ed3cb4f1c51",
+      "detected": "excellon",
+      "description": "Excellon NC drill",
+      "parse_route": "scripts/gerber_inventory.py (gerbonara)",
+      "route_status": "tested-synthetic"
+    }
+  ],
+  "note": "Hashes prove originals are untouched; re-run and compare before issuing any report."
+}

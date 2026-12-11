@@ -1,0 +1,1 @@
+2 components, 3 tracks, 3 nets, 2 signal layers

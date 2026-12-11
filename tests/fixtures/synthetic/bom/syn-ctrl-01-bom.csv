@@ -1,0 +1,17 @@
+# SYNTHETIC FIXTURE - not a real product BOM. Part numbers are real catalogue-style numbers used only as test strings; nothing here was checked against suppliers.
+Designator,Qty,Value,Footprint,Manufacturer,MPN,Description
+J1,1,230VAC_IN,TerminalBlock_3P_5.08,Phoenix Contact,1715734,Terminal block 3P 5.08mm 250V
+F1,1,T2A,Fuse_5x20,,,"Fuse 5x20 time-lag 2A 250V"
+RV1,1,S10K275,Varistor_D10,TDK,B72210S0271K101,Varistor 275VAC
+BR1,1,MB6S,SOIC-4,onsemi,MB6S,Bridge rectifier 600V
+T1,1,EE16 flyback,Transformer_EE16,,,Custom flyback transformer
+U3,1,PC817,DIP-4,Sharp,PC817X1NSZ9F,Optocoupler
+U1,1,LM2596S-5.0,TO-263-5,Texas Instruments,LM2596S-5.0/NOPB,Buck regulator
+L1,1,33uH,L_12x12,,,Power inductor 33uH
+C1,1,470uF 35V,CP_D10,Panasonic,EEU-FR1V471,Electrolytic
+C2,1,100nF,C_0603,,,MLCC X7R 50V
+U2,1,ESP32-S3-WROOM-1,ESP32-S3-WROOM-1,Espressif,ESP32-S3-WROOM-1-N8R8,Wi-Fi/BLE module
+Y1,1,8MHz,Crystal_3225,,,Crystal 8MHz
+J2,1,USB_C,USB_C_Receptacle,GCT,USB4105-GF-A,USB-C receptacle
+D1,1,USBLC6-2SC6,SOT-23-6,STMicroelectronics,USBLC6-2SC6,ESD protection
+C3,1,2.2nF Y1,C_Disc_D9,,,Y1 safety capacitor

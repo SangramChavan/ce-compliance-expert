@@ -1,0 +1,1 @@
+45 test points, 18 nets, units inch(0.0001)

@@ -1,0 +1,447 @@
+{
+ "source": {
+  "path": "/home/user/build/ce-compliance-expert/tests/fixtures/synthetic/fab-from-kicad/gerber",
+  "format": "gerber",
+  "unmodified": true,
+  "coordinate_frame": "Gerber frame, mm, +Y up",
+  "y_up": true
+ },
+ "extraction_losses": [
+  "component values, part numbers and schematic intent are not in Gerber data",
+  "PTH barrels and drill-only features are not modelled as copper in the canonical conversion",
+  "silkscreen/mask not used for safety assessment (copper only)"
+ ],
+ "assumptions": [
+  "No review config supplied: hazardous nets and isolation groups were guessed from net names. Confirm them before relying on the findings.",
+  "Isolation groups assumed as 'hazardous-named nets' vs 'all other nets'. Real barriers (functional vs basic vs reinforced) must be defined by the reviewer."
+ ],
+ "outline_basis": "outline polygon from file",
+ "hazardous_nets": [
+  "AC_L",
+  "AC_L_F",
+  "AC_N",
+  "FB_PRI",
+  "HV_DC+",
+  "HV_GND",
+  "SW_PRI"
+ ],
+ "isolation_groups": {
+  "assumed_hazardous": [
+   "AC_L",
+   "AC_L_F",
+   "AC_N",
+   "FB_PRI",
+   "HV_DC+",
+   "HV_GND",
+   "SW_PRI"
+  ],
+  "assumed_other": [
+   "+3V3",
+   "+5V",
+   "FB_SEC",
+   "GND",
+   "PE",
+   "SEC_24V",
+   "SW_BUCK",
+   "USB_DN",
+   "USB_DP",
+   "VBUS",
+   "XTAL_IN"
+  ]
+ },
+ "component_classes": {
+  "transformer": [
+   "T1"
+  ],
+  "varistor": [
+   "RV1"
+  ],
+  "connector": [
+   "J1",
+   "J2"
+  ],
+  "fuse": [
+   "F1"
+  ],
+  "crystal_oscillator": [
+   "Y1"
+  ],
+  "rf_module": [],
+  "antenna": []
+ },
+ "component_table": [
+  {
+   "ref": "U1",
+   "value": "",
+   "footprint": "",
+   "classes": [],
+   "x": 52.0,
+   "y": -13.0,
+   "side": "top"
+  },
+  {
+   "ref": "D1",
+   "value": "",
+   "footprint": "",
+   "classes": [],
+   "x": 62.0,
+   "y": -37.0,
+   "side": "top"
+  },
+  {
+   "ref": "T1",
+   "value": "",
+   "footprint": "",
+   "classes": [
+    "transformer"
+   ],
+   "x": 38.0,
+   "y": -15.0,
+   "side": "top"
+  },
+  {
+   "ref": "L1",
+   "value": "",
+   "footprint": "",
+   "classes": [],
+   "x": 52.0,
+   "y": -26.0,
+   "side": "top"
+  },
+  {
+   "ref": "C1",
+   "value": "",
+   "footprint": "",
+   "classes": [],
+   "x": 60.0,
+   "y": -15.0,
+   "side": "top"
+  },
+  {
+   "ref": "RV1",
+   "value": "",
+   "footprint": "",
+   "classes": [
+    "varistor"
+   ],
+   "x": 20.0,
+   "y": -15.0,
+   "side": "top"
+  },
+  {
+   "ref": "C2",
+   "value": "",
+   "footprint": "",
+   "classes": [],
+   "x": 66.0,
+   "y": -30.0,
+   "side": "top"
+  },
+  {
+   "ref": "J1",
+   "value": "",
+   "footprint": "",
+   "classes": [
+    "connector"
+   ],
+   "x": 4.0,
+   "y": -15.0,
+   "side": "top"
+  },
+  {
+   "ref": "U2",
+   "value": "",
+   "footprint": "",
+   "classes": [],
+   "x": 58.0,
+   "y": -43.0,
+   "side": "top"
+  },
+  {
+   "ref": "U3",
+   "value": "",
+   "footprint": "",
+   "classes": [],
+   "x": 38.0,
+   "y": -26.0,
+   "side": "top"
+  },
+  {
+   "ref": "F1",
+   "value": "",
+   "footprint": "",
+   "classes": [
+    "fuse"
+   ],
+   "x": 12.0,
+   "y": -10.0,
+   "side": "top"
+  },
+  {
+   "ref": "Y1",
+   "value": "",
+   "footprint": "",
+   "classes": [
+    "crystal_oscillator"
+   ],
+   "x": 78.6,
+   "y": -40.0,
+   "side": "top"
+  },
+  {
+   "ref": "BR1",
+   "value": "",
+   "footprint": "",
+   "classes": [],
+   "x": 26.0,
+   "y": -15.0,
+   "side": "top"
+  },
+  {
+   "ref": "J2",
+   "value": "",
+   "footprint": "",
+   "classes": [
+    "connector"
+   ],
+   "x": 40.0,
+   "y": -57.0,
+   "side": "top"
+  }
+ ],
+ "findings": [
+  {
+   "id": "PCB-001",
+   "severity": "High",
+   "category": "product-safety",
+   "location": {
+    "net": "AC_L",
+    "layer": "F.Cu",
+    "x": 4.0,
+    "y": -0.475
+   },
+   "observation": "Hazardous-voltage copper on net AC_L is 0.47 mm from the board edge (outline polygon from file).",
+   "applicable_requirement": "Clearance/creepage to accessible or earthed parts per the applicable safety standard (value not yet established).",
+   "compliance_impact": "Possible insufficient insulation to enclosure, fixings or user-accessible parts.",
+   "engineering_recommendation": "Establish the required distance (working voltage, OVC, pollution degree, material group, insulation grade) and confirm what sits at this edge in the enclosure.",
+   "verification": "Calculation against the standard's tables plus measurement on the assembly.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-002",
+   "severity": "High",
+   "category": "product-safety",
+   "location": {
+    "net": "HV_DC+ <-> SEC_24V",
+    "layer": "F.Cu",
+    "x": 42.0,
+    "y": -12.0,
+    "x2": 42.2,
+    "y2": -12.0
+   },
+   "observation": "Minimum same-layer copper spacing between isolation groups 'assumed_hazardous' and 'assumed_other' is 0.20 mm (nearest copper on HV_DC+ and SEC_24V).",
+   "applicable_requirement": "Creepage and clearance for the insulation grade of this barrier per the applicable product safety standard (e.g. EN IEC 62368-1, EN 61010-1, EN 60335-1, EN 60204-1). Required value not yet established.",
+   "compliance_impact": "If this is a protective (basic/reinforced) barrier, the spacing may be insufficient; cannot be judged until the requirement is set.",
+   "engineering_recommendation": "Supply working voltage, peak/impulse voltage, OVC, pollution degree, material group (CTI), insulation grade and altitude, read the required values from the standard and re-run with required_distances_mm.",
+   "verification": "Creepage/clearance calculation sheet, then hipot test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-003",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "+5V",
+    "layer": "F.Cu",
+    "x": 54.85,
+    "y": -19.5
+   },
+   "observation": "Power/hazardous net +5V: narrowest segment 0.80 mm (IPC-2221 estimate ~2.03 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-004",
+   "severity": "Medium",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "AC_L",
+    "layer": "F.Cu",
+    "x": 4.0,
+    "y": -5.26
+   },
+   "observation": "Power/hazardous net AC_L: narrowest segment 0.25 mm (IPC-2221 estimate ~0.88 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-005",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "AC_L_F",
+    "layer": "F.Cu",
+    "x": 20.0,
+    "y": -11.25
+   },
+   "observation": "Power/hazardous net AC_L_F: narrowest segment 1.00 mm (IPC-2221 estimate ~2.39 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-006",
+   "severity": "Medium",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "FB_PRI",
+    "layer": "F.Cu",
+    "x": 33.75,
+    "y": -24.73
+   },
+   "observation": "Power/hazardous net FB_PRI: narrowest segment 0.25 mm (IPC-2221 estimate ~0.88 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-007",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "HV_DC+",
+    "layer": "F.Cu",
+    "x": 30.5,
+    "y": -12.75
+   },
+   "observation": "Power/hazardous net HV_DC+: narrowest segment 1.00 mm (IPC-2221 estimate ~2.39 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-008",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "SEC_24V",
+    "layer": "F.Cu",
+    "x": 45.8,
+    "y": -12.5
+   },
+   "observation": "Power/hazardous net SEC_24V: narrowest segment 1.50 mm (IPC-2221 estimate ~3.21 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-009",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "SW_PRI",
+    "layer": "F.Cu",
+    "x": 31.5,
+    "y": -20.0
+   },
+   "observation": "Power/hazardous net SW_PRI: narrowest segment 1.00 mm (IPC-2221 estimate ~2.39 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-010",
+   "severity": "Medium",
+   "category": "emc-recommendation",
+   "location": {
+    "component": "Y1",
+    "x": 78.6,
+    "y": -40.0
+   },
+   "observation": "Crystal/oscillator Y1 (value unknown) is 1.4 mm from the board edge.",
+   "applicable_requirement": "EMC design practice; radiated emission limits of the applicable emission standard (e.g. EN 55032 / EN IEC 61000-6-3/-4).",
+   "compliance_impact": "Edge placement increases fringing fields and coupling to cables/enclosure seams; raises radiated-emission risk and ESD susceptibility.",
+   "engineering_recommendation": "Move the crystal inboard next to the MCU, keep its traces short over unbroken ground, guard with ground copper and vias.",
+   "verification": "Near-field probe scan and pre-compliance radiated emission scan.",
+   "confidence": "Probable"
+  },
+  {
+   "id": "PCB-011",
+   "severity": "Medium",
+   "category": "emc-recommendation",
+   "location": {
+    "component": "RV1 / J1",
+    "x": 20.0,
+    "y": -15.0
+   },
+   "observation": "Protection device RV1 (value unknown) is 16.0 mm from connector J1 it protects.",
+   "applicable_requirement": "EMC design practice for EN 61000-4-2/-4-4/-4-5 immunity.",
+   "compliance_impact": "Long trace between connector and clamp lets the transient couple into other circuitry before it is diverted.",
+   "engineering_recommendation": "Place the clamp at the connector with a short, low-inductance path to the chassis/ground reference.",
+   "verification": "ESD pre-compliance test at the connector (contact/air).",
+   "confidence": "Probable"
+  },
+  {
+   "id": "PCB-012",
+   "severity": "Informational",
+   "category": "emc-recommendation",
+   "location": {
+    "component": "J2",
+    "net": "USB_DN, USB_DP, VBUS",
+    "x": 40.0,
+    "y": -57.0
+   },
+   "observation": "Cannot confirm transient protection on connector J2 (USB_DN, USB_DP, VBUS): the source has no component values or part numbers.",
+   "applicable_requirement": "Immunity: EN 61000-4-2 (ESD), -4-4 (EFT), -4-5 (surge) as called up by the applicable immunity standard.",
+   "compliance_impact": "Unknown until the BOM or schematic is reviewed.",
+   "engineering_recommendation": "Supply the BOM or schematic so protection parts can be identified.",
+   "verification": "BOM/schematic review.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-013",
+   "severity": "Medium",
+   "category": "emc-recommendation",
+   "location": {
+    "layer": "B.Cu, F.Cu"
+   },
+   "observation": "No layer has a ground plane covering more than 60 % of the board (coverage by layer: {'B.Cu': 41.1, 'F.Cu': 0.3}).",
+   "applicable_requirement": "EMC design practice (return-path control).",
+   "compliance_impact": "Signals without a continuous adjacent reference have large loop areas: higher emissions and lower immunity.",
+   "engineering_recommendation": "Provide a continuous ground plane under high-speed and switching circuits (4-layer stack-up or a solid bottom pour with stitching vias).",
+   "verification": "Review return paths of critical nets; pre-compliance emission scan.",
+   "confidence": "Probable"
+  },
+  {
+   "id": "PCB-014",
+   "severity": "Low",
+   "category": "signal-integrity",
+   "location": {
+    "net": "USB_DP/USB_DN"
+   },
+   "observation": "Differential pair USB: routed lengths 29.4 mm / 25.5 mm (mismatch 4.0 mm).",
+   "applicable_requirement": "Interface specification (e.g. USB 2.0 90 \u03a9 differential) and EMC practice.",
+   "compliance_impact": "Skew converts differential to common-mode current, which radiates from cables.",
+   "engineering_recommendation": "Length-match and keep the pair over continuous ground; set an impedance-controlled stack-up with the fabricator.",
+   "verification": "Impedance coupon / TDR if needed; radiated emissions with cable attached.",
+   "confidence": "Probable"
+  }
+ ],
+ "disclaimer": "Automated geometric screening of design data. Not a laboratory result and not proof of conformity; a DRC/ERC pass is not CE compliance."
+}

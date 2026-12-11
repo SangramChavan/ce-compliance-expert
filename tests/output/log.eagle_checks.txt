@@ -1,0 +1,1 @@
+tests/output/eagle/findings.json: 4 findings {'Informational': 2, 'Medium': 2}

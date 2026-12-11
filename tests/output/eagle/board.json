@@ -1,0 +1,183 @@
+{
+ "extraction": {
+  "backend": "pcbnew",
+  "tool_version": "7.0.11",
+  "lost_information": [
+   "stack-up not readable: 'SwigPyObject' object has no attribute 'GetList'",
+   "no explicit stack-up in file; copper weight and dielectric unknown"
+  ]
+ },
+ "board": {
+  "copper_layer_count": 2,
+  "thickness_mm": 1.6,
+  "outline_bbox_mm": [
+   -0.025,
+   -30.025,
+   40.025,
+   0.025
+  ],
+  "outline_polygons": [
+   [
+    [
+     40.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -30.0
+    ],
+    [
+     40.0,
+     -30.0
+    ]
+   ]
+  ],
+  "stackup": [],
+  "design_rules": {
+   "min_clearance_mm": 0.0,
+   "min_track_mm": 0.0,
+   "copper_edge_clearance_mm": 0.5,
+   "min_hole_mm": 0.3
+  }
+ },
+ "components": [
+  {
+   "ref": "J1",
+   "value": "24VDC_IN",
+   "footprint": "TB2",
+   "library": "",
+   "side": "top",
+   "x": 6.0,
+   "y": -15.0,
+   "rotation_deg": 0.0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "VIN_24V",
+     "x": 3.46,
+     "y": -15.0,
+     "w": 2.2,
+     "h": 2.2,
+     "angle_deg": 0.0,
+     "drill_mm": 1.2,
+     "type": "PTH",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "GND",
+     "x": 8.54,
+     "y": -15.0,
+     "w": 2.2,
+     "h": 2.2,
+     "angle_deg": 0.0,
+     "drill_mm": 1.2,
+     "type": "PTH",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "R1",
+   "value": "0R",
+   "footprint": "R0805",
+   "library": "",
+   "side": "top",
+   "x": 20.0,
+   "y": -15.0,
+   "rotation_deg": 0.0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "VIN_24V",
+     "x": 19.05,
+     "y": -15.0,
+     "w": 1.0,
+     "h": 1.3,
+     "angle_deg": 0.0,
+     "drill_mm": 0.0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "VIN_PROT",
+     "x": 20.95,
+     "y": -15.0,
+     "w": 1.0,
+     "h": 1.3,
+     "angle_deg": 0.0,
+     "drill_mm": 0.0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  }
+ ],
+ "tracks": [
+  {
+   "net": "VIN_24V",
+   "layer": "F.Cu",
+   "width_mm": 0.6,
+   "x1": 3.46,
+   "y1": -15.0,
+   "x2": 19.05,
+   "y2": -15.0,
+   "length_mm": 15.59,
+   "kind": "PCB_TRACK"
+  },
+  {
+   "net": "GND",
+   "layer": "B.Cu",
+   "width_mm": 0.6,
+   "x1": 8.54,
+   "y1": -15.0,
+   "x2": 8.54,
+   "y2": -5.0,
+   "length_mm": 10.0,
+   "kind": "PCB_TRACK"
+  },
+  {
+   "net": "VIN_PROT",
+   "layer": "F.Cu",
+   "width_mm": 0.6,
+   "x1": 20.95,
+   "y1": -15.0,
+   "x2": 30.0,
+   "y2": -15.0,
+   "length_mm": 9.05,
+   "kind": "PCB_TRACK"
+  }
+ ],
+ "vias": [],
+ "zones": [],
+ "nets": [
+  "GND",
+  "VIN_24V",
+  "VIN_PROT"
+ ],
+ "connectivity": {
+  "unrouted_connections": 0
+ },
+ "source": {
+  "path": "/home/user/build/ce-compliance-expert/tests/output/eagle/syn-eagle-01.converted.kicad_pcb",
+  "format": "kicad_pcb",
+  "sha256": "8af33bbfb44dac2a2affc3d9e6d160e2b18ae098f02978f80e646e573a8d52bd",
+  "unmodified": true,
+  "coordinate_frame": "KiCad board frame, mm, +Y down"
+ }
+}

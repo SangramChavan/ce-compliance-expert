@@ -1,0 +1,1 @@
+tests/output/findings.nox2.json: 14 findings {'High': 2, 'Informational': 6, 'Medium': 5, 'Low': 1}

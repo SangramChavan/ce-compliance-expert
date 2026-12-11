@@ -1,0 +1,2 @@
+./src/common/stdpbase.cpp(59): assert ""traits"" failed in Get(): create wxApp before calling this
+tests/output/drc.json: {'DRC violations': 60, 'unconnected pads': 18, 'Footprint errors': 0} types={'silk_overlap': 19, 'silk_over_copper': 15, 'lib_footprint_issues': 15, 'copper_edge_clearance': 3, 'silk_edge_clearance': 2, 'track_dangling': 4, 'via_dangling': 1, 'isolated_copper': 1, 'unconnected_items': 18}

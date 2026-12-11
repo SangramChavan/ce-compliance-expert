@@ -1,0 +1,114 @@
+{
+ "source": {
+  "path": "/home/user/build/ce-compliance-expert/tests/fixtures/synthetic/kicad/syn-sch-01/syn-sch-01.kicad_sch",
+  "sha256": "63ec30dd988784ec7c6bc7fcaad7b79d26428259e42b0c5a68e0926bcdfbdc44",
+  "unmodified": true
+ },
+ "extraction": {
+  "backend": "kicad-cli 7.0.11 sch export netlist",
+  "lost_information": [
+   "graphical intent (notes, drawn boundaries, isolation markings) is not in a netlist; review the PDF/plot for it",
+   "symbol pin electrical types depend on the library; library errors propagate"
+  ]
+ },
+ "components": [
+  {
+   "ref": "J1",
+   "value": "24VDC_IN",
+   "footprint": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal",
+   "datasheet": "",
+   "fields": {
+    "MPN": "1803578",
+    "Sheetname": ""
+   },
+   "sheet": "/"
+  },
+  {
+   "ref": "R1",
+   "value": "0R 2512",
+   "footprint": "Resistor_SMD:R_2512_6332Metric",
+   "datasheet": "",
+   "fields": {
+    "Sheetname": ""
+   },
+   "sheet": "/"
+  }
+ ],
+ "nets": [
+  {
+   "name": "/VIN_24V",
+   "nodes": [
+    {
+     "ref": "J1",
+     "pin": "1",
+     "pinfunction": "Pin_1",
+     "pintype": "passive"
+    },
+    {
+     "ref": "R1",
+     "pin": "1",
+     "pinfunction": "",
+     "pintype": "passive"
+    }
+   ]
+  },
+  {
+   "name": "/VIN_PROT",
+   "nodes": [
+    {
+     "ref": "R1",
+     "pin": "2",
+     "pinfunction": "",
+     "pintype": "passive"
+    }
+   ]
+  },
+  {
+   "name": "unconnected-(J1-Pin_2-Pad2)",
+   "nodes": [
+    {
+     "ref": "J1",
+     "pin": "2",
+     "pinfunction": "Pin_2",
+     "pintype": "passive"
+    }
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "SCH-001",
+   "severity": "Medium",
+   "category": "electrical-design-rule",
+   "location": "component=J1",
+   "observation": "Connector J1 (24VDC_IN) has unconnected pin(s): 2.",
+   "applicable_requirement": "Schematic integrity (ERC).",
+   "engineering_recommendation": "Confirm the pin is intentionally unused; a missing return/ground connection is a common wiring error.",
+   "verification": "ERC in the CAD tool; continuity test on the first article.",
+   "confidence": "Verified"
+  },
+  {
+   "id": "SCH-002",
+   "severity": "Medium",
+   "category": "emc-recommendation",
+   "location": "component=J1, net=/VIN_24V",
+   "observation": "Net /VIN_24V at connector J1 has no protection-class part directly on it; none found one series element away either.",
+   "applicable_requirement": "Immunity tests called up by the applicable EMC standard (EN 61000-4-2/-4-4/-4-5/-4-6); for power ports also the safety standard's fault/overcurrent requirements.",
+   "engineering_recommendation": "Decide per port whether ESD/EFT/surge protection and overcurrent protection are needed (depends on port type, cable length and environment); document the decision.",
+   "verification": "Schematic review with the port classification; ESD/EFT/surge pre-compliance.",
+   "confidence": "Probable"
+  },
+  {
+   "id": "SCH-003",
+   "severity": "Low",
+   "category": "documentation",
+   "location": "component=R1",
+   "observation": "R1 (0R 2512) has no manufacturer part number field.",
+   "applicable_requirement": "Technical documentation must identify critical components; RoHS evidence is per part.",
+   "engineering_recommendation": "Add an MPN (and manufacturer) field to every BOM part, at least to safety-, EMC- and RF-relevant parts.",
+   "verification": "BOM review.",
+   "confidence": "Verified"
+  }
+ ],
+ "disclaimer": "Netlist heuristics. A missing protection part may be intentional or located elsewhere (e.g. inside a module); confirm each finding against the circuit and the port classification."
+}

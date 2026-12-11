@@ -1,0 +1,31 @@
+PASS kicad: 15 footprints, 20 tracks, 1 via, 1 zone (pcbnew)
+PASS kicad: kiutils backend agrees on counts
+PASS kicad: source file unmodified
+PASS checks: AC_L near edge found
+PASS checks: HV/SELV 0.20 mm spacing found
+PASS checks: no pass/fail without required values (isolation finding 'Requires inspection')
+PASS checks: crystal near edge found
+PASS checks: ESD part far from USB connector found
+PASS config: Critical findings appear only with reviewer-supplied values
+PASS drc: ran and reported unconnected items
+PASS drc: DRC did not flag the 0.20 mm HV/SELV gap (DRC is not a safety check)
+PASS gerber: 6 layers, 1 drill file, 18 X2 nets, job file read
+PASS gerber: pygerber cross-check ran on every layer
+PASS gerber: same AC_L edge and HV/SELV findings as KiCad
+PASS no-X2 gerber: missing nets reported as lost information
+PASS ipc356: 45 test points, 18 nets, all pads matched
+PASS no-X2 + IPC-D-356: safety findings recovered
+PASS eagle: converted, original and its folder untouched
+PASS eagle: 2 parts, 3 tracks, nets VIN_24V/GND/VIN_PROT
+PASS ipc2581: 2 parts, 3 tracks, 3 nets, stack-up 3 layers
+PASS ipc2581: rotated pad positions computed (R1 pads at y 14.05 / 15.95)
+PASS pdf: schematic PDF text extracted with refdes J1, R1 (text only, no netlist)
+PASS schematic: J1 unconnected pin and missing MPN on R1 found
+PASS bom evidence: documented line accepted, undocumented 'Evidence available' refused, exemption flagged
+PASS bom: CSV and XLSX give identical lines
+PASS bom: Y-capacitor without MPN flagged High
+PASS bom: C3 in BOM but not on board
+PASS bom: no line marked compliant without evidence
+PASS render: 7 images in render-kicad
+PASS render: 7 images in render-gerber
+30/30 assertions passed

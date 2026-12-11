@@ -1,0 +1,117 @@
+{
+ "source": {
+  "path": "/home/user/build/ce-compliance-expert/tests/output/eagle/syn-eagle-01.converted.kicad_pcb",
+  "format": "kicad_pcb",
+  "sha256": "8af33bbfb44dac2a2affc3d9e6d160e2b18ae098f02978f80e646e573a8d52bd",
+  "unmodified": true,
+  "coordinate_frame": "KiCad board frame, mm, +Y down"
+ },
+ "extraction_losses": [
+  "stack-up not readable: 'SwigPyObject' object has no attribute 'GetList'",
+  "no explicit stack-up in file; copper weight and dielectric unknown"
+ ],
+ "assumptions": [
+  "No review config supplied: hazardous nets and isolation groups were guessed from net names. Confirm them before relying on the findings."
+ ],
+ "outline_basis": "outline polygon from file",
+ "hazardous_nets": [],
+ "isolation_groups": {},
+ "component_classes": {
+  "connector": [
+   "J1"
+  ],
+  "crystal_oscillator": [],
+  "rf_module": [],
+  "antenna": []
+ },
+ "component_table": [
+  {
+   "ref": "J1",
+   "value": "24VDC_IN",
+   "footprint": "TB2",
+   "classes": [
+    "connector"
+   ],
+   "x": 6.0,
+   "y": -15.0,
+   "side": "top"
+  },
+  {
+   "ref": "R1",
+   "value": "0R",
+   "footprint": "R0805",
+   "classes": [],
+   "x": 20.0,
+   "y": -15.0,
+   "side": "top"
+  }
+ ],
+ "findings": [
+  {
+   "id": "PCB-001",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "VIN_24V",
+    "layer": "F.Cu",
+    "x": 11.255,
+    "y": -15.0
+   },
+   "observation": "Power/hazardous net VIN_24V: narrowest segment 0.60 mm (IPC-2221 estimate ~1.65 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-002",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "VIN_PROT",
+    "layer": "F.Cu",
+    "x": 25.475,
+    "y": -15.0
+   },
+   "observation": "Power/hazardous net VIN_PROT: narrowest segment 0.60 mm (IPC-2221 estimate ~1.65 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-003",
+   "severity": "Medium",
+   "category": "emc-recommendation",
+   "location": {
+    "component": "J1",
+    "net": "VIN_24V",
+    "x": 6.0,
+    "y": -15.0
+   },
+   "observation": "No TVS/ESD/varistor device on the board shares a net with connector J1 (VIN_24V).",
+   "applicable_requirement": "Immunity: EN 61000-4-2 (ESD), -4-4 (EFT), -4-5 (surge) as called up by the applicable immunity standard.",
+   "compliance_impact": "External ports without protection are a common cause of ESD/surge test failures.",
+   "engineering_recommendation": "Confirm in the schematic whether protection exists elsewhere (e.g. inside a module or upstream); if not, add a suitably rated device at the connector.",
+   "verification": "Schematic review, then ESD/EFT/surge pre-compliance tests.",
+   "confidence": "Probable"
+  },
+  {
+   "id": "PCB-004",
+   "severity": "Medium",
+   "category": "emc-recommendation",
+   "location": {
+    "layer": "B.Cu, F.Cu"
+   },
+   "observation": "No layer has a ground plane covering more than 60 % of the board (coverage by layer: {'B.Cu': 0.8, 'F.Cu': 0.3}).",
+   "applicable_requirement": "EMC design practice (return-path control).",
+   "compliance_impact": "Signals without a continuous adjacent reference have large loop areas: higher emissions and lower immunity.",
+   "engineering_recommendation": "Provide a continuous ground plane under high-speed and switching circuits (4-layer stack-up or a solid bottom pour with stitching vias).",
+   "verification": "Review return paths of critical nets; pre-compliance emission scan.",
+   "confidence": "Probable"
+  }
+ ],
+ "disclaimer": "Automated geometric screening of design data. Not a laboratory result and not proof of conformity; a DRC/ERC pass is not CE compliance."
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC FIXTURE: hand-written minimal IPC-2581 (rev C style) file for parser testing.
+     Written from public descriptions of the format; NOT validated against the IPC-2581 XSD and not produced by a CAD tool. -->
+<IPC-2581 revision="C" xmlns="http://webstds.ipc.org/2581">
+  <Content roleRef="Owner">
+    <FunctionMode mode="FABRICATION" level="1"/>
+    <StepRef name="board"/>
+    <LayerRef name="TOP"/><LayerRef name="BOTTOM"/>
+    <DictionaryStandard units="MILLIMETER">
+      <EntryStandard id="RECT_1.0x1.3"><RectCenter width="1.0" height="1.3"/></EntryStandard>
+      <EntryStandard id="CIRC_2.2"><Circle diameter="2.2"/></EntryStandard>
+    </DictionaryStandard>
+  </Content>
+  <Ecad name="syn-2581-01">
+    <CadHeader units="MILLIMETER"/>
+    <CadData>
+      <Layer name="TOP" layerFunction="SIGNAL" side="TOP" polarity="POSITIVE"/>
+      <Layer name="BOTTOM" layerFunction="SIGNAL" side="BOTTOM" polarity="POSITIVE"/>
+      <Stackup name="2L" overallThickness="1.6" whereMeasured="METAL" tolPlus="0.16" tolMinus="0.16">
+        <StackupGroup name="g" thickness="1.6" tolPlus="0" tolMinus="0">
+          <StackupLayer layerOrGroupRef="TOP" thickness="0.035" tolPlus="0" tolMinus="0" sequence="1"/>
+          <StackupLayer layerOrGroupRef="CORE" thickness="1.53" tolPlus="0" tolMinus="0" sequence="2"/>
+          <StackupLayer layerOrGroupRef="BOTTOM" thickness="0.035" tolPlus="0" tolMinus="0" sequence="3"/>
+        </StackupGroup>
+      </Stackup>
+      <Step name="board">
+        <Datum x="0" y="0"/>
+        <Profile><Polygon><PolyBegin x="0" y="0"/><PolyStepSegment x="40" y="0"/><PolyStepSegment x="40" y="30"/><PolyStepSegment x="0" y="30"/><PolyStepSegment x="0" y="0"/></Polygon></Profile>
+        <Package name="R0805" type="RECTANGLE">
+          <Pin number="1"><Location x="-0.95" y="0"/><StandardPrimitiveRef id="RECT_1.0x1.3"/></Pin>
+          <Pin number="2"><Location x="0.95" y="0"/><StandardPrimitiveRef id="RECT_1.0x1.3"/></Pin>
+        </Package>
+        <Package name="TB2" type="OTHER">
+          <Pin number="1" type="THRU"><Location x="-2.54" y="0"/><StandardPrimitiveRef id="CIRC_2.2"/></Pin>
+          <Pin number="2" type="THRU"><Location x="2.54" y="0"/><StandardPrimitiveRef id="CIRC_2.2"/></Pin>
+        </Package>
+        <Component refDes="J1" packageRef="TB2" layerRef="TOP" part="1715721" mountType="THMT"><Xform rotation="0"/><Location x="6" y="15"/></Component>
+        <Component refDes="R1" packageRef="R0805" layerRef="TOP" part="RC0805JR-070RL" mountType="SMT"><Xform rotation="90"/><Location x="20" y="15"/></Component>
+        <LogicalNet name="VIN_24V"><PinRef componentRef="J1" pin="1"/><PinRef componentRef="R1" pin="1"/></LogicalNet>
+        <LogicalNet name="GND"><PinRef componentRef="J1" pin="2"/></LogicalNet>
+        <LogicalNet name="VIN_PROT"><PinRef componentRef="R1" pin="2"/></LogicalNet>
+        <LayerFeature layerRef="TOP">
+          <Set net="VIN_24V"><Features><Line startX="3.46" startY="15" endX="20" endY="14.05"><LineDesc lineEnd="ROUND" lineWidth="0.6"/></Line></Features></Set>
+          <Set net="VIN_PROT"><Features><Line startX="20" startY="15.95" endX="39.7" endY="15.95"><LineDesc lineEnd="ROUND" lineWidth="0.6"/></Line></Features></Set>
+        </LayerFeature>
+        <LayerFeature layerRef="BOTTOM">
+          <Set net="GND"><Features><Line startX="8.54" startY="15" endX="8.54" endY="5"><LineDesc lineEnd="ROUND" lineWidth="0.6"/></Line></Features></Set>
+        </LayerFeature>
+      </Step>
+    </CadData>
+  </Ecad>
+</IPC-2581>

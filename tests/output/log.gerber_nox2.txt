@@ -1,0 +1,3 @@
+/opt/cevenv/lib/python3.13/site-packages/gerbonara/layers.py:518: UserWarning: Ambiguous gerber filenames. Trying last-resort autoguesser.
+  warnings.warn('Ambiguous gerber filenames. Trying last-resort autoguesser.')
+layers=3 drill_files=1 x2_nets=0 job=yes

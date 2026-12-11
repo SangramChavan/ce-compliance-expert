@@ -1,0 +1,1 @@
+layers=6 drill_files=1 x2_nets=18 job=yes

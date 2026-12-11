@@ -1,0 +1,7 @@
+tests/output/render-kicad/layer_B_Cu.png
+tests/output/render-kicad/layer_F_Cu.png
+tests/output/render-kicad/ground_view.png
+tests/output/render-kicad/placement.png
+tests/output/render-kicad/power_routing.png
+tests/output/render-kicad/isolation_view.png
+tests/output/render-kicad/annotated_findings.png

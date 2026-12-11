@@ -1,0 +1,1 @@
+tests/output/findings.kicad.json: 17 findings {'High': 3, 'Informational': 6, 'Medium': 7, 'Low': 1}

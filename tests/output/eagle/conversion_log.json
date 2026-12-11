@@ -1,0 +1,23 @@
+{
+ "source": "/home/user/build/ce-compliance-expert/tests/fixtures/synthetic/eagle/syn-eagle-01.brd",
+ "sha256": "46a05f3421d0970efd5c4e41e67d6b6561e34d72143374b27e794499f3c4d2a9",
+ "plugin": "EAGLE",
+ "kicad_version": "7.0.11+dfsg-1build4",
+ "known_losses": [
+  "polygon pour priorities/thermal settings may differ; re-pour before trusting copper",
+  "design rules (DRU) partly mapped",
+  "library attributes (MPN) may not carry over"
+ ],
+ "footprints": 2,
+ "tracks_and_vias": 3,
+ "zones": 0,
+ "nets": 3,
+ "result": "converted",
+ "output": "tests/output/eagle/syn-eagle-01.converted.kicad_pcb",
+ "source_unmodified": true,
+ "source_folder_unchanged": true,
+ "side_files_written_by_importer": [
+  "syn-eagle-01.kicad_dru"
+ ],
+ "next": "Run kicad_extract.py on the output; compare part count, net count and board size with the original tool before relying on findings."
+}

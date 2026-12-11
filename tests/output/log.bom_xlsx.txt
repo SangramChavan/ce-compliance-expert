@@ -1,0 +1,1 @@
+15 lines, 11 findings {'Informational': 4, 'High': 3, 'Low': 2, 'Medium': 2}

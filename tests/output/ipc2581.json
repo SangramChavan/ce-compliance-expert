@@ -1,0 +1,200 @@
+{
+ "source": {
+  "path": "tests/fixtures/synthetic/ipc2581/syn-2581-01.xml",
+  "format": "IPC-2581",
+  "sha256": "6a7047b9e0b85bbc26aaee4cc3d464786a71ead3195ec007197aa5620220198a",
+  "unmodified": true,
+  "coordinate_frame": "IPC-2581 frame, mm, +Y up",
+  "y_up": true
+ },
+ "board": {
+  "copper_layer_count": 2,
+  "outline_polygons": [
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0
+    ],
+    [
+     40.0,
+     30.0
+    ],
+    [
+     0.0,
+     30.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "outline_bbox_mm": [
+   0.0,
+   0.0,
+   40.0,
+   30.0
+  ],
+  "stackup": [
+   {
+    "layer": "TOP",
+    "thickness_mm": 0.035,
+    "sequence": "1"
+   },
+   {
+    "layer": "CORE",
+    "thickness_mm": 1.53,
+    "sequence": "2"
+   },
+   {
+    "layer": "BOTTOM",
+    "thickness_mm": 0.035,
+    "sequence": "3"
+   }
+  ],
+  "design_rules": {}
+ },
+ "components": [
+  {
+   "ref": "J1",
+   "value": "",
+   "footprint": "TB2",
+   "library": "",
+   "side": "top",
+   "x": 6.0,
+   "y": 15.0,
+   "rotation_deg": 0.0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "VIN_24V",
+     "x": 3.46,
+     "y": 15.0,
+     "w": 2.2,
+     "h": 2.2,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "PTH",
+     "layers": [
+      "F.Cu",
+      "B.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "GND",
+     "x": 8.54,
+     "y": 15.0,
+     "w": 2.2,
+     "h": 2.2,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "PTH",
+     "layers": [
+      "F.Cu",
+      "B.Cu"
+     ]
+    }
+   ],
+   "fields": {
+    "part": "1715721"
+   }
+  },
+  {
+   "ref": "R1",
+   "value": "",
+   "footprint": "R0805",
+   "library": "",
+   "side": "top",
+   "x": 20.0,
+   "y": 15.0,
+   "rotation_deg": 90.0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "VIN_24V",
+     "x": 20.0,
+     "y": 14.05,
+     "w": 1.3,
+     "h": 1.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "VIN_PROT",
+     "x": 20.0,
+     "y": 15.95,
+     "w": 1.3,
+     "h": 1.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {
+    "part": "RC0805JR-070RL"
+   }
+  }
+ ],
+ "tracks": [
+  {
+   "net": "VIN_24V",
+   "layer": "F.Cu",
+   "width_mm": 0.6,
+   "x1": 3.46,
+   "y1": 15.0,
+   "x2": 20.0,
+   "y2": 14.05,
+   "length_mm": 16.56725988206861
+  },
+  {
+   "net": "VIN_PROT",
+   "layer": "F.Cu",
+   "width_mm": 0.6,
+   "x1": 20.0,
+   "y1": 15.95,
+   "x2": 39.7,
+   "y2": 15.95,
+   "length_mm": 19.700000000000003
+  },
+  {
+   "net": "GND",
+   "layer": "B.Cu",
+   "width_mm": 0.6,
+   "x1": 8.54,
+   "y1": 15.0,
+   "x2": 8.54,
+   "y2": 5.0,
+   "length_mm": 10.0
+  }
+ ],
+ "vias": [],
+ "zones": [],
+ "nets": [
+  "GND",
+  "VIN_24V",
+  "VIN_PROT"
+ ],
+ "connectivity": {
+  "unrouted_connections": null
+ },
+ "extraction": {
+  "backend": "ipc2581_extract (xml.etree)",
+  "lost_information": [
+   "component values are not in the ECAD section (only part numbers if given)",
+   "plane/region copper not converted unless given as Line features"
+  ]
+ }
+}

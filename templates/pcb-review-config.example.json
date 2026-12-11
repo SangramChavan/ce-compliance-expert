@@ -1,0 +1,16 @@
+{
+  "_comment": "Review configuration for scripts/pcb_checks.py. Fill in from the product's own analysis. Every number you put in required_distances_mm must come from the applicable standard's tables for THIS product (working voltage, peak/impulse voltage, overvoltage category, pollution degree, material group/CTI, insulation grade, altitude). Record the clause in 'source'. Leave required_distances_mm empty if not yet established: the script will then report measured distances as 'Requires inspection' instead of pass/fail.",
+  "hazardous_net_patterns": ["^AC_", "MAINS", "^HV", "_PRI$"],
+  "isolation_groups": {
+    "primary_hazardous": ["^AC_", "^HV", "_PRI$", "^SW_PRI$", "^HV_GND$", "^FB_PRI$"],
+    "secondary_selv": ["^SEC_", "^GND$", "^\\+5V$", "^\\+3V3$", "^USB_", "^VBUS$", "^FB_SEC$"]
+  },
+  "required_distances_mm": {
+    "primary_hazardous-secondary_selv": {"creepage": null, "clearance": null, "insulation": "reinforced?", "source": "standard, edition, table/clause - TO BE COMPLETED"},
+    "hazardous_to_edge": {"value": null, "source": "standard, edition, clause - TO BE COMPLETED (distance to accessible/earthed parts at the board edge, considering the enclosure)"}
+  },
+  "net_currents_A": {"AC_L": null, "SEC_24V": null},
+  "copper_thickness_um": {"outer": 35, "inner": 35},
+  "allowed_temp_rise_C": 10,
+  "heuristics": {"crystal_edge_mm": 5.0, "esd_max_distance_mm": 10.0, "switch_node_length_mm": 15.0, "antenna_copper_radius_mm": 6.0, "hazard_edge_flag_mm": 3.0}
+}

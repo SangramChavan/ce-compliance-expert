@@ -1,0 +1,203 @@
+{
+ "source": "/home/user/build/ce-compliance-expert/tests/fixtures/synthetic/fab-no-x2/gerber",
+ "generator": "custom",
+ "layers": [
+  {
+   "side": "bottom",
+   "function": "copper",
+   "file": "syn-ctrl-01-B_Cu.gbl",
+   "objects": {
+    "Flash": 12,
+    "Region": 1
+   },
+   "bbox_mm": [
+    [
+     3.0,
+     -59.0
+    ],
+    [
+     79.0,
+     -1.0
+    ]
+   ],
+   "min_line_width_mm": null,
+   "pygerber_bbox_mm": [
+    [
+     3.0,
+     -59.3
+    ],
+    [
+     79.3,
+     -0.7
+    ]
+   ],
+   "pygerber_max_difference_mm": 0.3,
+   "pygerber_agrees": false
+  },
+  {
+   "side": "top",
+   "function": "copper",
+   "file": "syn-ctrl-01-F_Cu.gtl",
+   "objects": {
+    "Flash": 45,
+    "Line": 20
+   },
+   "bbox_mm": [
+    [
+     3.0,
+     -57.6
+    ],
+    [
+     79.3,
+     -0.475
+    ]
+   ],
+   "min_line_width_mm": 0.2,
+   "pygerber_bbox_mm": [
+    [
+     3.0,
+     -57.6
+    ],
+    [
+     79.3,
+     -0.475
+    ]
+   ],
+   "pygerber_max_difference_mm": 0.0,
+   "pygerber_agrees": true
+  },
+  {
+   "side": "mechanical",
+   "function": "outline",
+   "file": "syn-ctrl-01-Edge_Cuts.gm1",
+   "objects": {
+    "Line": 4
+   },
+   "bbox_mm": [
+    [
+     -0.05,
+     -60.05
+    ],
+    [
+     80.05,
+     0.05
+    ]
+   ],
+   "min_line_width_mm": 0.1,
+   "pygerber_bbox_mm": [
+    [
+     -0.05,
+     -60.05
+    ],
+    [
+     80.05,
+     0.05
+    ]
+   ],
+   "pygerber_max_difference_mm": 0.0,
+   "pygerber_agrees": true
+  }
+ ],
+ "drill": [
+  {
+   "file": "syn-ctrl-01.drl",
+   "plating": "unknown plating",
+   "hits_by_diameter_mm": {
+    "0.3": 1,
+    "1.0": 11
+   },
+   "min_hole_mm": 0.3
+  }
+ ],
+ "job": {
+  "file": "syn-ctrl-01-job.gbrjob",
+  "general_specs": {
+   "ProjectId": {
+    "Name": "syn-ctrl-01",
+    "GUID": "73796e2d-6374-4726-9c2d-30312e6b6963",
+    "Revision": "rev?"
+   },
+   "Size": {
+    "X": 80.1,
+    "Y": 60.1
+   },
+   "LayerNumber": 2,
+   "BoardThickness": 1.6,
+   "Finish": "None"
+  },
+  "design_rules": [
+   {
+    "Layers": "Outer",
+    "PadToPad": 0.2,
+    "PadToTrack": 0.2,
+    "TrackToTrack": 0.2,
+    "MinLineWidth": 0.2,
+    "TrackToRegion": 0.3,
+    "RegionToRegion": 0.3
+   }
+  ],
+  "material_stackup": [
+   {
+    "Type": "Legend",
+    "Name": "Top Silk Screen"
+   },
+   {
+    "Type": "SolderPaste",
+    "Name": "Top Solder Paste"
+   },
+   {
+    "Type": "SolderMask",
+    "Name": "Top Solder Mask"
+   },
+   {
+    "Type": "Copper",
+    "Name": "F.Cu"
+   },
+   {
+    "Type": "Dielectric",
+    "Material": "FR4",
+    "Name": "F.Cu/B.Cu",
+    "Notes": "Type: dielectric layer 1 (from F.Cu to B.Cu)"
+   },
+   {
+    "Type": "Copper",
+    "Name": "B.Cu"
+   },
+   {
+    "Type": "SolderMask",
+    "Name": "Bottom Solder Mask"
+   },
+   {
+    "Type": "SolderPaste",
+    "Name": "Bottom Solder Paste"
+   },
+   {
+    "Type": "Legend",
+    "Name": "Bottom Silk Screen"
+   }
+  ]
+ },
+ "lost_information": [
+  "automatic layer identification failed (('Cannot figure out gerber file mapping. Partial map is: ', {'inner_01 copper': ...); used file-extension map; confirm layer roles",
+  "no Gerber X2 net attributes: nets cannot be identified; isolation/spacing checks need a netlist (IPC-D-356) or the CAD source",
+  "component values, part numbers and schematic intent are not in Gerber data",
+  "PTH barrels and drill-only features are not modelled as copper in the canonical conversion",
+  "silkscreen/mask not used for safety assessment (copper only)"
+ ],
+ "outline_bbox_mm": [
+  [
+   -0.05,
+   -60.05
+  ],
+  [
+   80.05,
+   0.05
+  ]
+ ],
+ "board_size_mm": [
+  80.1,
+  60.1
+ ],
+ "x2_net_attributes": [],
+ "sources_unmodified": true
+}

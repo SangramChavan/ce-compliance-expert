@@ -1,0 +1,7 @@
+tests/output/render-gerber/layer_B_Cu.png
+tests/output/render-gerber/layer_F_Cu.png
+tests/output/render-gerber/ground_view.png
+tests/output/render-gerber/placement.png
+tests/output/render-gerber/power_routing.png
+tests/output/render-gerber/isolation_view.png
+tests/output/render-gerber/annotated_findings.png

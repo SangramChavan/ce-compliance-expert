@@ -1,0 +1,1 @@
+tests/output/findings.config.json: 17 findings {'High': 2, 'Critical': 2, 'Informational': 6, 'Medium': 6, 'Low': 1}

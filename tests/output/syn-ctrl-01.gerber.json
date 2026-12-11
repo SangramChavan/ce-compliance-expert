@@ -1,0 +1,1391 @@
+{
+ "board": {
+  "copper_layer_count": 2,
+  "outline_polygons": [
+   [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     80.0,
+     0.0
+    ],
+    [
+     80.0,
+     -60.0
+    ],
+    [
+     0.0,
+     -60.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "outline_bbox_mm": [
+   -0.05,
+   -60.05,
+   80.05,
+   0.05
+  ],
+  "stackup": [
+   {
+    "Type": "Legend",
+    "Name": "Top Silk Screen"
+   },
+   {
+    "Type": "SolderPaste",
+    "Name": "Top Solder Paste"
+   },
+   {
+    "Type": "SolderMask",
+    "Name": "Top Solder Mask"
+   },
+   {
+    "Type": "Copper",
+    "Name": "F.Cu"
+   },
+   {
+    "Type": "Dielectric",
+    "Material": "FR4",
+    "Name": "F.Cu/B.Cu",
+    "Notes": "Type: dielectric layer 1 (from F.Cu to B.Cu)"
+   },
+   {
+    "Type": "Copper",
+    "Name": "B.Cu"
+   },
+   {
+    "Type": "SolderMask",
+    "Name": "Bottom Solder Mask"
+   },
+   {
+    "Type": "SolderPaste",
+    "Name": "Bottom Solder Paste"
+   },
+   {
+    "Type": "Legend",
+    "Name": "Bottom Silk Screen"
+   }
+  ],
+  "design_rules": {},
+  "thickness_mm": 1.6
+ },
+ "components": [
+  {
+   "ref": "U1",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 52.0,
+   "y": -13.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "SEC_24V",
+     "x": 48.6,
+     "y": -13.0,
+     "w": 1.0,
+     "h": 1.5,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "SW_BUCK",
+     "x": 50.3,
+     "y": -13.0,
+     "w": 1.0,
+     "h": 1.5,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "3",
+     "net": "GND",
+     "x": 52.0,
+     "y": -13.0,
+     "w": 1.0,
+     "h": 1.5,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "4",
+     "net": "+5V",
+     "x": 53.7,
+     "y": -13.0,
+     "w": 1.0,
+     "h": 1.5,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "5",
+     "net": "GND",
+     "x": 55.4,
+     "y": -13.0,
+     "w": 1.0,
+     "h": 1.5,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "D1",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 62.0,
+   "y": -37.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "USB_DP",
+     "x": 61.0,
+     "y": -37.0,
+     "w": 0.6,
+     "h": 1.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "GND",
+     "x": 62.0,
+     "y": -37.0,
+     "w": 0.6,
+     "h": 1.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "3",
+     "net": "USB_DN",
+     "x": 63.0,
+     "y": -37.0,
+     "w": 0.6,
+     "h": 1.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "T1",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 38.0,
+   "y": -15.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "HV_DC+",
+     "x": 33.0,
+     "y": -12.0,
+     "w": 1.6,
+     "h": 1.6,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "SW_PRI",
+     "x": 33.0,
+     "y": -18.0,
+     "w": 1.6,
+     "h": 1.6,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "3",
+     "net": "SEC_24V",
+     "x": 43.0,
+     "y": -12.0,
+     "w": 1.6,
+     "h": 1.6,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "4",
+     "net": "GND",
+     "x": 43.0,
+     "y": -18.0,
+     "w": 1.6,
+     "h": 1.6,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "1",
+     "net": "HV_DC+",
+     "x": 33.0,
+     "y": -12.0,
+     "w": 1.6,
+     "h": 1.6,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "SW_PRI",
+     "x": 33.0,
+     "y": -18.0,
+     "w": 1.6,
+     "h": 1.6,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    },
+    {
+     "number": "3",
+     "net": "SEC_24V",
+     "x": 43.0,
+     "y": -12.0,
+     "w": 1.6,
+     "h": 1.6,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    },
+    {
+     "number": "4",
+     "net": "GND",
+     "x": 43.0,
+     "y": -18.0,
+     "w": 1.6,
+     "h": 1.6,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "L1",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 52.0,
+   "y": -26.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "SW_BUCK",
+     "x": 48.0,
+     "y": -26.0,
+     "w": 2.5,
+     "h": 3.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "+5V",
+     "x": 56.0,
+     "y": -26.0,
+     "w": 2.5,
+     "h": 3.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "C1",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 60.0,
+   "y": -15.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "SEC_24V",
+     "x": 60.0,
+     "y": -13.5,
+     "w": 1.6,
+     "h": 1.6,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "GND",
+     "x": 60.0,
+     "y": -16.5,
+     "w": 1.6,
+     "h": 1.6,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "RV1",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 20.0,
+   "y": -15.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "AC_L_F",
+     "x": 20.0,
+     "y": -12.5,
+     "w": 1.8,
+     "h": 1.8,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "AC_N",
+     "x": 20.0,
+     "y": -17.5,
+     "w": 1.8,
+     "h": 1.8,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "1",
+     "net": "AC_L_F",
+     "x": 20.0,
+     "y": -12.5,
+     "w": 1.8,
+     "h": 1.8,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "AC_N",
+     "x": 20.0,
+     "y": -17.5,
+     "w": 1.8,
+     "h": 1.8,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "C2",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 66.0,
+   "y": -30.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "+3V3",
+     "x": 65.2,
+     "y": -30.0,
+     "w": 0.8,
+     "h": 0.9,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "GND",
+     "x": 66.8,
+     "y": -30.0,
+     "w": 0.8,
+     "h": 0.9,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "J1",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 4.0,
+   "y": -15.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "AC_L",
+     "x": 4.0,
+     "y": -9.92,
+     "w": 2.0,
+     "h": 2.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "AC_N",
+     "x": 4.0,
+     "y": -15.0,
+     "w": 2.0,
+     "h": 2.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "3",
+     "net": "PE",
+     "x": 4.0,
+     "y": -20.08,
+     "w": 2.0,
+     "h": 2.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "1",
+     "net": "AC_L",
+     "x": 4.0,
+     "y": -9.92,
+     "w": 2.0,
+     "h": 2.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "AC_N",
+     "x": 4.0,
+     "y": -15.0,
+     "w": 2.0,
+     "h": 2.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    },
+    {
+     "number": "3",
+     "net": "PE",
+     "x": 4.0,
+     "y": -20.08,
+     "w": 2.0,
+     "h": 2.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "U2",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 58.0,
+   "y": -43.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "GND",
+     "x": 58.0,
+     "y": -39.0,
+     "w": 0.9,
+     "h": 1.5,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "+3V3",
+     "x": 58.0,
+     "y": -41.0,
+     "w": 0.9,
+     "h": 1.5,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "3",
+     "net": "USB_DP",
+     "x": 58.0,
+     "y": -43.0,
+     "w": 0.9,
+     "h": 1.5,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "4",
+     "net": "USB_DN",
+     "x": 58.0,
+     "y": -45.0,
+     "w": 0.9,
+     "h": 1.5,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "5",
+     "net": "XTAL_IN",
+     "x": 58.0,
+     "y": -47.0,
+     "w": 0.9,
+     "h": 1.5,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "U3",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 38.0,
+   "y": -26.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "FB_PRI",
+     "x": 35.5,
+     "y": -24.73,
+     "w": 1.2,
+     "h": 0.8,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "HV_GND",
+     "x": 35.5,
+     "y": -27.27,
+     "w": 1.2,
+     "h": 0.8,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "3",
+     "net": "FB_SEC",
+     "x": 40.5,
+     "y": -24.73,
+     "w": 1.2,
+     "h": 0.8,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "4",
+     "net": "GND",
+     "x": 40.5,
+     "y": -27.27,
+     "w": 1.2,
+     "h": 0.8,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "F1",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 12.0,
+   "y": -10.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "AC_L",
+     "x": 9.0,
+     "y": -10.0,
+     "w": 2.0,
+     "h": 2.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "AC_L_F",
+     "x": 15.0,
+     "y": -10.0,
+     "w": 2.0,
+     "h": 2.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "1",
+     "net": "AC_L",
+     "x": 9.0,
+     "y": -10.0,
+     "w": 2.0,
+     "h": 2.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "AC_L_F",
+     "x": 15.0,
+     "y": -10.0,
+     "w": 2.0,
+     "h": 2.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "B.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "Y1",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 78.6,
+   "y": -40.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "XTAL_IN",
+     "x": 78.6,
+     "y": -38.9,
+     "w": 1.4,
+     "h": 1.2,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "GND",
+     "x": 78.6,
+     "y": -41.1,
+     "w": 1.4,
+     "h": 1.2,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "BR1",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 26.0,
+   "y": -15.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "AC_L_F",
+     "x": 24.0,
+     "y": -13.5,
+     "w": 1.0,
+     "h": 1.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "AC_N",
+     "x": 24.0,
+     "y": -16.5,
+     "w": 1.0,
+     "h": 1.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "3",
+     "net": "HV_DC+",
+     "x": 28.0,
+     "y": -13.5,
+     "w": 1.0,
+     "h": 1.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "4",
+     "net": "HV_GND",
+     "x": 28.0,
+     "y": -16.5,
+     "w": 1.0,
+     "h": 1.0,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  },
+  {
+   "ref": "J2",
+   "value": "",
+   "footprint": "",
+   "library": "",
+   "side": "top",
+   "x": 40.0,
+   "y": -57.0,
+   "rotation_deg": 0,
+   "pads": [
+    {
+     "number": "1",
+     "net": "USB_DP",
+     "x": 39.0,
+     "y": -57.0,
+     "w": 0.3,
+     "h": 1.2,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "2",
+     "net": "USB_DN",
+     "x": 41.0,
+     "y": -57.0,
+     "w": 0.3,
+     "h": 1.2,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "3",
+     "net": "GND",
+     "x": 37.0,
+     "y": -57.0,
+     "w": 0.6,
+     "h": 1.2,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    },
+    {
+     "number": "4",
+     "net": "VBUS",
+     "x": 43.0,
+     "y": -57.0,
+     "w": 0.6,
+     "h": 1.2,
+     "angle_deg": 0,
+     "drill_mm": 0,
+     "type": "SMD",
+     "layers": [
+      "F.Cu"
+     ]
+    }
+   ],
+   "fields": {}
+  }
+ ],
+ "tracks": [
+  {
+   "net": "AC_L",
+   "layer": "F.Cu",
+   "width_mm": 0.25,
+   "x1": 4.0,
+   "y1": -9.92,
+   "x2": 4.0,
+   "y2": -0.6,
+   "length_mm": 9.32,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "AC_L",
+   "layer": "F.Cu",
+   "width_mm": 0.25,
+   "x1": 9.0,
+   "y1": -0.6,
+   "x2": 9.0,
+   "y2": -10.0,
+   "length_mm": 9.4,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "AC_L",
+   "layer": "F.Cu",
+   "width_mm": 0.25,
+   "x1": 4.0,
+   "y1": -9.92,
+   "x2": 9.0,
+   "y2": -9.92,
+   "length_mm": 5.0,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "AC_L",
+   "layer": "F.Cu",
+   "width_mm": 0.25,
+   "x1": 9.0,
+   "y1": -9.92,
+   "x2": 9.0,
+   "y2": -10.0,
+   "length_mm": 0.08000000000000007,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "AC_L",
+   "layer": "F.Cu",
+   "width_mm": 0.25,
+   "x1": 4.0,
+   "y1": -0.6,
+   "x2": 9.0,
+   "y2": -0.6,
+   "length_mm": 5.0,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "AC_L_F",
+   "layer": "F.Cu",
+   "width_mm": 1.0,
+   "x1": 20.0,
+   "y1": -10.0,
+   "x2": 20.0,
+   "y2": -12.5,
+   "length_mm": 2.5,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "AC_L_F",
+   "layer": "F.Cu",
+   "width_mm": 1.0,
+   "x1": 15.0,
+   "y1": -10.0,
+   "x2": 20.0,
+   "y2": -10.0,
+   "length_mm": 5.0,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "HV_DC+",
+   "layer": "F.Cu",
+   "width_mm": 1.0,
+   "x1": 28.0,
+   "y1": -13.5,
+   "x2": 33.0,
+   "y2": -12.0,
+   "length_mm": 5.220153254455275,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "HV_DC+",
+   "layer": "F.Cu",
+   "width_mm": 1.0,
+   "x1": 33.0,
+   "y1": -12.0,
+   "x2": 41.5,
+   "y2": -12.0,
+   "length_mm": 8.5,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "SW_PRI",
+   "layer": "F.Cu",
+   "width_mm": 1.0,
+   "x1": 33.0,
+   "y1": -18.0,
+   "x2": 30.0,
+   "y2": -22.0,
+   "length_mm": 5.0,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "SEC_24V",
+   "layer": "F.Cu",
+   "width_mm": 1.5,
+   "x1": 43.0,
+   "y1": -12.0,
+   "x2": 48.6,
+   "y2": -13.0,
+   "length_mm": 5.688585061331158,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "FB_PRI",
+   "layer": "F.Cu",
+   "width_mm": 0.25,
+   "x1": 35.5,
+   "y1": -24.73,
+   "x2": 32.0,
+   "y2": -24.73,
+   "length_mm": 3.5,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "FB_SEC",
+   "layer": "F.Cu",
+   "width_mm": 0.25,
+   "x1": 40.5,
+   "y1": -24.73,
+   "x2": 44.0,
+   "y2": -24.73,
+   "length_mm": 3.5,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "SW_BUCK",
+   "layer": "F.Cu",
+   "width_mm": 0.3,
+   "x1": 50.3,
+   "y1": -13.0,
+   "x2": 48.0,
+   "y2": -26.0,
+   "length_mm": 13.201893803541974,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "+5V",
+   "layer": "F.Cu",
+   "width_mm": 0.8,
+   "x1": 56.0,
+   "y1": -26.0,
+   "x2": 53.7,
+   "y2": -13.0,
+   "length_mm": 13.201893803541974,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "USB_DP",
+   "layer": "F.Cu",
+   "width_mm": 0.2,
+   "x1": 39.0,
+   "y1": -47.0,
+   "x2": 58.0,
+   "y2": -43.0,
+   "length_mm": 19.4164878389476,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "USB_DP",
+   "layer": "F.Cu",
+   "width_mm": 0.2,
+   "x1": 39.0,
+   "y1": -57.0,
+   "x2": 39.0,
+   "y2": -47.0,
+   "length_mm": 10.0,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "USB_DN",
+   "layer": "F.Cu",
+   "width_mm": 0.2,
+   "x1": 41.0,
+   "y1": -49.0,
+   "x2": 58.0,
+   "y2": -45.0,
+   "length_mm": 17.46424919657298,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "USB_DN",
+   "layer": "F.Cu",
+   "width_mm": 0.2,
+   "x1": 41.0,
+   "y1": -57.0,
+   "x2": 41.0,
+   "y2": -49.0,
+   "length_mm": 8.0,
+   "kind": "gerber_line"
+  },
+  {
+   "net": "XTAL_IN",
+   "layer": "F.Cu",
+   "width_mm": 0.2,
+   "x1": 58.0,
+   "y1": -47.0,
+   "x2": 78.6,
+   "y2": -38.9,
+   "length_mm": 22.135265979879254,
+   "kind": "gerber_line"
+  }
+ ],
+ "vias": [
+  {
+   "net": "GND",
+   "x": 60.0,
+   "y": -20.0,
+   "diameter_mm": 0.6,
+   "drill_mm": 0.3,
+   "layers": [
+    "F.Cu",
+    "B.Cu"
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "net": "GND",
+   "layers": [
+    "B.Cu"
+   ],
+   "is_keepout": false,
+   "outline_bbox_mm": null,
+   "filled_area_mm2": null,
+   "filled_polygons": {
+    "B.Cu": [
+     [
+      [
+       78.943039,
+       -1.019685
+      ],
+      [
+       78.988794,
+       -1.072489
+      ],
+      [
+       79.0,
+       -1.124
+      ],
+      [
+       79.0,
+       -58.876
+      ],
+      [
+       78.980315,
+       -58.943039
+      ],
+      [
+       78.927511,
+       -58.988794
+      ],
+      [
+       78.876,
+       -59.0
+      ],
+      [
+       45.124,
+       -59.0
+      ],
+      [
+       45.056961,
+       -58.980315
+      ],
+      [
+       45.011206,
+       -58.927511
+      ],
+      [
+       45.0,
+       -58.876
+      ],
+      [
+       45.0,
+       -1.124
+      ],
+      [
+       45.019685,
+       -1.056961
+      ],
+      [
+       45.072489,
+       -1.011206
+      ],
+      [
+       45.124,
+       -1.0
+      ],
+      [
+       78.876,
+       -1.0
+      ],
+      [
+       78.943039,
+       -1.019685
+      ]
+     ]
+    ]
+   },
+   "is_filled": true
+  }
+ ],
+ "connectivity": {
+  "unrouted_connections": null
+ },
+ "nets": [
+  "+3V3",
+  "+5V",
+  "AC_L",
+  "AC_L_F",
+  "AC_N",
+  "FB_PRI",
+  "FB_SEC",
+  "GND",
+  "HV_DC+",
+  "HV_GND",
+  "PE",
+  "SEC_24V",
+  "SW_BUCK",
+  "SW_PRI",
+  "USB_DN",
+  "USB_DP",
+  "VBUS",
+  "XTAL_IN"
+ ],
+ "extraction": {
+  "backend": "gerbonara",
+  "tool_version": "gerbonara",
+  "lost_information": [
+   "component values, part numbers and schematic intent are not in Gerber data",
+   "PTH barrels and drill-only features are not modelled as copper in the canonical conversion",
+   "silkscreen/mask not used for safety assessment (copper only)"
+  ]
+ },
+ "source": {
+  "path": "/home/user/build/ce-compliance-expert/tests/fixtures/synthetic/fab-from-kicad/gerber",
+  "format": "gerber",
+  "unmodified": true,
+  "coordinate_frame": "Gerber frame, mm, +Y up",
+  "y_up": true
+ }
+}

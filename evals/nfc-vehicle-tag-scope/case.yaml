@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: nfc-vehicle-tag-scope
+expected_outcome: |
+  Treats the passive tag and the powered reader separately; explains vehicle aftermarket electronics may fall under vehicle type-approval (UNECE R10) rather than the EMC Directive and that this needs a decision; RED applies to the reader's radio functions; flags assumptions and items to verify.

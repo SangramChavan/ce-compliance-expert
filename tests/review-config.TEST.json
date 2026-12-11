@@ -1,0 +1,13 @@
+{
+  "_comment": "TEST VALUES ONLY - NOT FROM ANY STANDARD. Used to exercise the pass/fail code path of pcb_checks.py on the synthetic board. Do not copy these numbers into a real review.",
+  "hazardous_net_patterns": ["^AC_", "^HV", "_PRI$"],
+  "isolation_groups": {
+    "primary": ["^AC_", "^HV", "_PRI$", "^SW_PRI$", "^HV_GND$", "^FB_PRI$"],
+    "secondary": ["^SEC_", "^GND$", "^\\+5V$", "^\\+3V3$", "^USB_", "^VBUS$", "^FB_SEC$", "^SW_BUCK$"]
+  },
+  "required_distances_mm": {
+    "primary-secondary": {"creepage": 6.4, "clearance": 4.0, "source": "TEST VALUE ONLY - not from a standard"},
+    "hazardous_to_edge": {"value": 3.0, "source": "TEST VALUE ONLY - not from a standard"}
+  },
+  "net_currents_A": {"AC_L": 2.0}
+}

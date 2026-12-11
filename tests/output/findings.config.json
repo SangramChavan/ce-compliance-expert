@@ -1,0 +1,525 @@
+{
+ "source": {
+  "path": "/home/user/build/ce-compliance-expert/tests/fixtures/synthetic/kicad/syn-ctrl-01/syn-ctrl-01.kicad_pcb",
+  "format": "kicad_pcb",
+  "sha256": "f7bcc9676f92784e105280e5457d2388c0c8104406cc62c8ceea1a00af86ac77",
+  "unmodified": true,
+  "coordinate_frame": "KiCad board frame, mm, +Y down"
+ },
+ "extraction_losses": [
+  "stack-up not readable: 'SwigPyObject' object has no attribute 'GetList'",
+  "no explicit stack-up in file; copper weight and dielectric unknown"
+ ],
+ "assumptions": [],
+ "outline_basis": "outline polygon from file",
+ "hazardous_nets": [
+  "AC_L",
+  "AC_L_F",
+  "AC_N",
+  "FB_PRI",
+  "HV_DC+",
+  "HV_GND",
+  "SW_PRI"
+ ],
+ "isolation_groups": {
+  "primary": [
+   "AC_L",
+   "AC_L_F",
+   "AC_N",
+   "FB_PRI",
+   "HV_DC+",
+   "HV_GND",
+   "SW_PRI"
+  ],
+  "secondary": [
+   "+3V3",
+   "+5V",
+   "FB_SEC",
+   "GND",
+   "SEC_24V",
+   "SW_BUCK",
+   "USB_DN",
+   "USB_DP",
+   "VBUS"
+  ]
+ },
+ "component_classes": {
+  "switching_regulator": [
+   "U1"
+  ],
+  "rf_module": [
+   "U2"
+  ],
+  "connector": [
+   "J2",
+   "J1"
+  ],
+  "varistor": [
+   "RV1"
+  ],
+  "esd_tvs": [
+   "D1"
+  ],
+  "optocoupler_isolator": [
+   "U3"
+  ],
+  "antenna": [
+   "AE1"
+  ],
+  "inductor": [
+   "L1"
+  ],
+  "fuse": [
+   "F1"
+  ],
+  "crystal_oscillator": [
+   "Y1"
+  ],
+  "transformer": [
+   "T1"
+  ]
+ },
+ "component_table": [
+  {
+   "ref": "U1",
+   "value": "LM2596S-5.0",
+   "footprint": "TO-263-5",
+   "classes": [
+    "switching_regulator"
+   ],
+   "x": 52.0,
+   "y": 15.0,
+   "side": "top"
+  },
+  {
+   "ref": "C2",
+   "value": "100nF",
+   "footprint": "C_0603",
+   "classes": [],
+   "x": 66.0,
+   "y": 30.0,
+   "side": "top"
+  },
+  {
+   "ref": "U2",
+   "value": "ESP32-S3-WROOM-1",
+   "footprint": "RF_Module_ESP32-S3-WROOM-1",
+   "classes": [
+    "rf_module"
+   ],
+   "x": 66.0,
+   "y": 45.0,
+   "side": "top"
+  },
+  {
+   "ref": "BR1",
+   "value": "MB6S",
+   "footprint": "SOIC-4_bridge",
+   "classes": [],
+   "x": 26.0,
+   "y": 15.0,
+   "side": "top"
+  },
+  {
+   "ref": "J2",
+   "value": "USB_C_Receptacle",
+   "footprint": "USB_C_Receptacle_GCT_USB4085",
+   "classes": [
+    "connector"
+   ],
+   "x": 40.0,
+   "y": 57.0,
+   "side": "top"
+  },
+  {
+   "ref": "RV1",
+   "value": "MOV 275VAC",
+   "footprint": "Varistor_D7mm",
+   "classes": [
+    "varistor"
+   ],
+   "x": 20.0,
+   "y": 15.0,
+   "side": "top"
+  },
+  {
+   "ref": "D1",
+   "value": "USBLC6-2SC6",
+   "footprint": "SOT-23-6",
+   "classes": [
+    "esd_tvs"
+   ],
+   "x": 62.0,
+   "y": 38.0,
+   "side": "top"
+  },
+  {
+   "ref": "U3",
+   "value": "PC817",
+   "footprint": "SMD-4_optocoupler",
+   "classes": [
+    "optocoupler_isolator"
+   ],
+   "x": 38.0,
+   "y": 26.0,
+   "side": "top"
+  },
+  {
+   "ref": "AE1",
+   "value": "Antenna_keepout_marker",
+   "footprint": "Antenna_PCB_keepout",
+   "classes": [
+    "antenna"
+   ],
+   "x": 74.0,
+   "y": 52.0,
+   "side": "top"
+  },
+  {
+   "ref": "L1",
+   "value": "33uH 3A",
+   "footprint": "L_Bourns_SRR1260",
+   "classes": [
+    "inductor"
+   ],
+   "x": 52.0,
+   "y": 26.0,
+   "side": "top"
+  },
+  {
+   "ref": "F1",
+   "value": "T2A 250V",
+   "footprint": "Fuse_5x20",
+   "classes": [
+    "fuse"
+   ],
+   "x": 12.0,
+   "y": 10.0,
+   "side": "top"
+  },
+  {
+   "ref": "C1",
+   "value": "470uF 35V",
+   "footprint": "CP_Elec_8x10",
+   "classes": [],
+   "x": 60.0,
+   "y": 15.0,
+   "side": "top"
+  },
+  {
+   "ref": "J1",
+   "value": "230VAC_IN",
+   "footprint": "TerminalBlock_3P_5.08mm",
+   "classes": [
+    "connector"
+   ],
+   "x": 4.0,
+   "y": 15.0,
+   "side": "top"
+  },
+  {
+   "ref": "Y1",
+   "value": "8MHz",
+   "footprint": "Crystal_SMD_3225",
+   "classes": [
+    "crystal_oscillator"
+   ],
+   "x": 78.6,
+   "y": 40.0,
+   "side": "top"
+  },
+  {
+   "ref": "T1",
+   "value": "EE16 flyback xfmr",
+   "footprint": "Transformer_EE16",
+   "classes": [
+    "transformer"
+   ],
+   "x": 38.0,
+   "y": 15.0,
+   "side": "top"
+  }
+ ],
+ "findings": [
+  {
+   "id": "PCB-001",
+   "severity": "High",
+   "category": "electrical-design-rule",
+   "location": {
+    "component": null,
+    "net": null,
+    "layer": null
+   },
+   "observation": "18 unrouted connection(s) reported by the KiCad connectivity engine.",
+   "applicable_requirement": "Design completeness (fabrication/electrical design rule, not a CE requirement in itself).",
+   "compliance_impact": "An incomplete board cannot be tested or assessed; any test result would not represent the product.",
+   "engineering_recommendation": "Complete routing or confirm intentional (e.g. net-ties, jumpers) and re-run DRC.",
+   "verification": "Re-run scripts/run_drc.py and confirm zero unconnected items.",
+   "confidence": "Verified"
+  },
+  {
+   "id": "PCB-002",
+   "severity": "Critical",
+   "category": "product-safety",
+   "location": {
+    "net": "AC_L",
+    "layer": "F.Cu",
+    "x": 9.0,
+    "y": 0.475
+   },
+   "observation": "Hazardous-voltage copper on net AC_L is 0.47 mm from the board edge; reviewer-required minimum is 3.0 mm.",
+   "applicable_requirement": "TEST VALUE ONLY - not from a standard",
+   "compliance_impact": "Accessible board edge, mounting hardware or enclosure may come within the required distance of hazardous voltage.",
+   "engineering_recommendation": "Pull copper back from the edge or add a slot/insulating barrier; re-check against the enclosure drawing.",
+   "verification": "Measure on the assembled product; dielectric strength test per the product standard.",
+   "confidence": "Verified"
+  },
+  {
+   "id": "PCB-003",
+   "severity": "Critical",
+   "category": "product-safety",
+   "location": {
+    "net": "HV_DC+ <-> SEC_24V",
+    "layer": "F.Cu",
+    "x": 42.0,
+    "y": 12.0,
+    "x2": 42.2,
+    "y2": 12.0
+   },
+   "observation": "Minimum same-layer copper spacing between isolation groups 'primary' and 'secondary' is 0.20 mm; required (reviewer-supplied) creepage 6.4 mm / clearance 4.0 mm.",
+   "applicable_requirement": "TEST VALUE ONLY - not from a standard",
+   "compliance_impact": "Insulation across this barrier would not meet the stated requirement.",
+   "engineering_recommendation": "Increase spacing, add a routed slot (check slot width the standard credits), or move parts; re-verify creepage along all surface paths including under components.",
+   "verification": "Dielectric strength (hipot) test and creepage/clearance measurement per the product standard.",
+   "confidence": "Verified"
+  },
+  {
+   "id": "PCB-004",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "+5V",
+    "layer": "F.Cu",
+    "x": 54.85,
+    "y": 19.5
+   },
+   "observation": "Power/hazardous net +5V: narrowest segment 0.80 mm (IPC-2221 estimate ~2.03 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-005",
+   "severity": "High",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "AC_L",
+    "layer": "F.Cu",
+    "x": 6.5,
+    "y": 0.6
+   },
+   "observation": "Narrowest segment of AC_L is 0.25 mm; IPC-2221 estimate ~0.88 A for 10 \u00b0C rise at 35 \u00b5m copper, below the stated 2.0 A.",
+   "applicable_requirement": "Temperature limits of the product safety standard (heating test); IPC-2152 for trace sizing.",
+   "compliance_impact": "Excess temperature rise, possible failure of the heating test or fire-enclosure assumptions.",
+   "engineering_recommendation": "Widen the trace / add copper on another layer / use a pour; recompute with IPC-2152 including adjacent planes.",
+   "verification": "Thermal imaging under maximum load, then heating test.",
+   "confidence": "Probable"
+  },
+  {
+   "id": "PCB-006",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "AC_L_F",
+    "layer": "F.Cu",
+    "x": 17.5,
+    "y": 10.0
+   },
+   "observation": "Power/hazardous net AC_L_F: narrowest segment 1.00 mm (IPC-2221 estimate ~2.39 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-007",
+   "severity": "Medium",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "FB_PRI",
+    "layer": "F.Cu",
+    "x": 33.75,
+    "y": 24.73
+   },
+   "observation": "Power/hazardous net FB_PRI: narrowest segment 0.25 mm (IPC-2221 estimate ~0.88 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-008",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "HV_DC+",
+    "layer": "F.Cu",
+    "x": 37.25,
+    "y": 12.0
+   },
+   "observation": "Power/hazardous net HV_DC+: narrowest segment 1.00 mm (IPC-2221 estimate ~2.39 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-009",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "SEC_24V",
+    "layer": "F.Cu",
+    "x": 45.8,
+    "y": 12.5
+   },
+   "observation": "Power/hazardous net SEC_24V: narrowest segment 1.50 mm (IPC-2221 estimate ~3.21 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-010",
+   "severity": "Informational",
+   "category": "thermal-power-integrity",
+   "location": {
+    "net": "SW_PRI",
+    "layer": "F.Cu",
+    "x": 31.5,
+    "y": 20.0
+   },
+   "observation": "Power/hazardous net SW_PRI: narrowest segment 1.00 mm (IPC-2221 estimate ~2.39 A at 10 \u00b0C rise). Design current not supplied.",
+   "applicable_requirement": "Trace sizing practice (IPC-2152); heating test of the product standard.",
+   "compliance_impact": "Cannot judge without the design current; fuse rating and fault current also matter for mains paths.",
+   "engineering_recommendation": "Provide the continuous and fault currents for this net (config net_currents_A).",
+   "verification": "Calculation, then thermal test.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-011",
+   "severity": "Medium",
+   "category": "emc-recommendation",
+   "location": {
+    "component": "Y1",
+    "x": 78.6,
+    "y": 40.0
+   },
+   "observation": "Crystal/oscillator Y1 (8MHz) is 1.4 mm from the board edge.",
+   "applicable_requirement": "EMC design practice; radiated emission limits of the applicable emission standard (e.g. EN 55032 / EN IEC 61000-6-3/-4).",
+   "compliance_impact": "Edge placement increases fringing fields and coupling to cables/enclosure seams; raises radiated-emission risk and ESD susceptibility.",
+   "engineering_recommendation": "Move the crystal inboard next to the MCU, keep its traces short over unbroken ground, guard with ground copper and vias.",
+   "verification": "Near-field probe scan and pre-compliance radiated emission scan.",
+   "confidence": "Probable"
+  },
+  {
+   "id": "PCB-012",
+   "severity": "Medium",
+   "category": "emc-recommendation",
+   "location": {
+    "component": "D1 / J2",
+    "x": 62.0,
+    "y": 38.0
+   },
+   "observation": "Protection device D1 (USBLC6-2SC6) is 29.1 mm from connector J2 it protects.",
+   "applicable_requirement": "EMC design practice for EN 61000-4-2/-4-4/-4-5 immunity.",
+   "compliance_impact": "Long trace between connector and clamp lets the transient couple into other circuitry before it is diverted.",
+   "engineering_recommendation": "Place the clamp at the connector with a short, low-inductance path to the chassis/ground reference.",
+   "verification": "ESD pre-compliance test at the connector (contact/air).",
+   "confidence": "Probable"
+  },
+  {
+   "id": "PCB-013",
+   "severity": "Medium",
+   "category": "emc-recommendation",
+   "location": {
+    "component": "RV1 / J1",
+    "x": 20.0,
+    "y": 15.0
+   },
+   "observation": "Protection device RV1 (MOV 275VAC) is 16.0 mm from connector J1 it protects.",
+   "applicable_requirement": "EMC design practice for EN 61000-4-2/-4-4/-4-5 immunity.",
+   "compliance_impact": "Long trace between connector and clamp lets the transient couple into other circuitry before it is diverted.",
+   "engineering_recommendation": "Place the clamp at the connector with a short, low-inductance path to the chassis/ground reference.",
+   "verification": "ESD pre-compliance test at the connector (contact/air).",
+   "confidence": "Probable"
+  },
+  {
+   "id": "PCB-014",
+   "severity": "Informational",
+   "category": "rf-design",
+   "location": {
+    "component": "U2",
+    "x": 66.0,
+    "y": 45.0
+   },
+   "observation": "RF part U2 (ESP32-S3-WROOM-1): centre 14.0 mm from edge; foreign copper within 6.0 mm: none found.",
+   "applicable_requirement": "Module integration guide antenna keep-out; RED Art. 3(2) radio performance and Art. 3(1)(a) RF exposure assessment; module grant conditions.",
+   "compliance_impact": "Copper or components in the antenna keep-out detune the antenna and can change radiated power/spurious emissions, invalidating reliance on module test data.",
+   "engineering_recommendation": "Check the module datasheet keep-out drawing, place the antenna at the board edge with no copper on any layer beneath it, keep switching circuits away.",
+   "verification": "Antenna return-loss/OTA check; RED radio tests on the final product configuration.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-015",
+   "severity": "Medium",
+   "category": "rf-design",
+   "location": {
+    "component": "AE1",
+    "x": 74.0,
+    "y": 52.0
+   },
+   "observation": "RF part AE1 (Antenna_keepout_marker): centre 6.0 mm from edge; foreign copper within 6.0 mm: GND@B.Cu.",
+   "applicable_requirement": "Module integration guide antenna keep-out; RED Art. 3(2) radio performance and Art. 3(1)(a) RF exposure assessment; module grant conditions.",
+   "compliance_impact": "Copper or components in the antenna keep-out detune the antenna and can change radiated power/spurious emissions, invalidating reliance on module test data.",
+   "engineering_recommendation": "Check the module datasheet keep-out drawing, place the antenna at the board edge with no copper on any layer beneath it, keep switching circuits away.",
+   "verification": "Antenna return-loss/OTA check; RED radio tests on the final product configuration.",
+   "confidence": "Requires inspection"
+  },
+  {
+   "id": "PCB-016",
+   "severity": "Medium",
+   "category": "emc-recommendation",
+   "location": {
+    "layer": "B.Cu, F.Cu"
+   },
+   "observation": "No layer has a ground plane covering more than 60 % of the board (coverage by layer: {'B.Cu': 41.1, 'F.Cu': 0.3}).",
+   "applicable_requirement": "EMC design practice (return-path control).",
+   "compliance_impact": "Signals without a continuous adjacent reference have large loop areas: higher emissions and lower immunity.",
+   "engineering_recommendation": "Provide a continuous ground plane under high-speed and switching circuits (4-layer stack-up or a solid bottom pour with stitching vias).",
+   "verification": "Review return paths of critical nets; pre-compliance emission scan.",
+   "confidence": "Probable"
+  },
+  {
+   "id": "PCB-017",
+   "severity": "Low",
+   "category": "signal-integrity",
+   "location": {
+    "net": "USB_DP/USB_DN"
+   },
+   "observation": "Differential pair USB: routed lengths 29.4 mm / 25.5 mm (mismatch 4.0 mm).",
+   "applicable_requirement": "Interface specification (e.g. USB 2.0 90 \u03a9 differential) and EMC practice.",
+   "compliance_impact": "Skew converts differential to common-mode current, which radiates from cables.",
+   "engineering_recommendation": "Length-match and keep the pair over continuous ground; set an impedance-controlled stack-up with the fabricator.",
+   "verification": "Impedance coupon / TDR if needed; radiated emissions with cable attached.",
+   "confidence": "Probable"
+  }
+ ],
+ "disclaimer": "Automated geometric screening of design data. Not a laboratory result and not proof of conformity; a DRC/ERC pass is not CE compliance."
+}

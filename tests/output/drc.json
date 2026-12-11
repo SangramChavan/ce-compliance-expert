@@ -1,0 +1,639 @@
+{
+ "board": "/home/user/build/ce-compliance-expert/tests/fixtures/synthetic/kicad/syn-ctrl-01/syn-ctrl-01.kicad_pcb",
+ "method": "pcbnew.WriteDRCReport (KiCad 7.0.11)",
+ "summary": {
+  "DRC violations": 60,
+  "unconnected pads": 18,
+  "Footprint errors": 0
+ },
+ "counts_by_type": {
+  "silk_overlap": 19,
+  "silk_over_copper": 15,
+  "lib_footprint_issues": 15,
+  "copper_edge_clearance": 3,
+  "silk_edge_clearance": 2,
+  "track_dangling": 4,
+  "via_dangling": 1,
+  "isolated_copper": 1,
+  "unconnected_items": 18
+ },
+ "items": [
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(52.0000 mm, 15.0000 mm): Reference 'U1'",
+    "@(52.0000 mm, 15.0000 mm): Value 'LM2596S-5.0' of U1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(52.0000 mm, 15.0000 mm): Value 'LM2596S-5.0' of U1",
+    "@(38.0000 mm, 15.0000 mm): Value 'EE16 flyback xfmr' of T1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(52.0000 mm, 15.0000 mm): Value 'LM2596S-5.0' of U1",
+    "@(60.0000 mm, 15.0000 mm): Value '470uF 35V' of C1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(40.0000 mm, 57.0000 mm): Reference 'J2'",
+    "@(40.0000 mm, 57.0000 mm): Value 'USB_C_Receptacle' of J2"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(26.0000 mm, 15.0000 mm): Reference 'BR1'",
+    "@(26.0000 mm, 15.0000 mm): Value 'MB6S' of BR1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(26.0000 mm, 15.0000 mm): Value 'MB6S' of BR1",
+    "@(20.0000 mm, 15.0000 mm): Value 'MOV 275VAC' of RV1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(20.0000 mm, 15.0000 mm): Value 'MOV 275VAC' of RV1",
+    "@(26.0000 mm, 15.0000 mm): Reference 'BR1'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(20.0000 mm, 15.0000 mm): Reference 'RV1'",
+    "@(20.0000 mm, 15.0000 mm): Value 'MOV 275VAC' of RV1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(38.0000 mm, 26.0000 mm): Reference 'U3'",
+    "@(38.0000 mm, 26.0000 mm): Value 'PC817' of U3"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(52.0000 mm, 26.0000 mm): Reference 'L1'",
+    "@(52.0000 mm, 26.0000 mm): Value '33uH 3A' of L1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(38.0000 mm, 15.0000 mm): Reference 'T1'",
+    "@(38.0000 mm, 15.0000 mm): Value 'EE16 flyback xfmr' of T1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(12.0000 mm, 10.0000 mm): Reference 'F1'",
+    "@(12.0000 mm, 10.0000 mm): Value 'T2A 250V' of F1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(4.0000 mm, 15.0000 mm): Reference 'J1'",
+    "@(4.0000 mm, 15.0000 mm): Value '230VAC_IN' of J1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(60.0000 mm, 15.0000 mm): Value '470uF 35V' of C1",
+    "@(60.0000 mm, 15.0000 mm): Reference 'C1'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(66.0000 mm, 30.0000 mm): Reference 'C2'",
+    "@(66.0000 mm, 30.0000 mm): Value '100nF' of C2"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(66.0000 mm, 45.0000 mm): Reference 'U2'",
+    "@(66.0000 mm, 45.0000 mm): Value 'ESP32-S3-WROOM-1' of U2"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(62.0000 mm, 38.0000 mm): Reference 'D1'",
+    "@(62.0000 mm, 38.0000 mm): Value 'USBLC6-2SC6' of D1"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(74.0000 mm, 52.0000 mm): Value 'Antenna_keepout_marker' of AE1",
+    "@(74.0000 mm, 52.0000 mm): Reference 'AE1'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "message": "Silkscreen overlap",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(78.6000 mm, 40.0000 mm): Reference 'Y1'",
+    "@(78.6000 mm, 40.0000 mm): Value '8MHz' of Y1"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(66.0000 mm, 30.0000 mm): Reference 'C2'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(66.0000 mm, 30.0000 mm): Value '100nF' of C2"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(66.0000 mm, 45.0000 mm): Value 'ESP32-S3-WROOM-1' of U2"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(40.0000 mm, 57.0000 mm): Reference 'J2'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(40.0000 mm, 57.0000 mm): Value 'USB_C_Receptacle' of J2"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(62.0000 mm, 38.0000 mm): Reference 'D1'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(62.0000 mm, 38.0000 mm): Value 'USBLC6-2SC6' of D1"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(52.0000 mm, 26.0000 mm): Value '33uH 3A' of L1"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(12.0000 mm, 10.0000 mm): Value 'T2A 250V' of F1"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(60.0000 mm, 15.0000 mm): Reference 'C1'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(60.0000 mm, 15.0000 mm): Value '470uF 35V' of C1"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(4.0000 mm, 15.0000 mm): Reference 'J1'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(4.0000 mm, 15.0000 mm): Value '230VAC_IN' of J1"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(78.6000 mm, 40.0000 mm): Reference 'Y1'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "message": "Silkscreen clipped by solder mask",
+   "details": [
+    "@(78.6000 mm, 40.0000 mm): Value '8MHz' of Y1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(52.0000 mm, 15.0000 mm): Footprint U1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(66.0000 mm, 30.0000 mm): Footprint C2"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(66.0000 mm, 45.0000 mm): Footprint U2"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(26.0000 mm, 15.0000 mm): Footprint BR1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(40.0000 mm, 57.0000 mm): Footprint J2"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(20.0000 mm, 15.0000 mm): Footprint RV1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(62.0000 mm, 38.0000 mm): Footprint D1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(38.0000 mm, 26.0000 mm): Footprint U3"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(74.0000 mm, 52.0000 mm): Footprint AE1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(52.0000 mm, 26.0000 mm): Footprint L1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(12.0000 mm, 10.0000 mm): Footprint F1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(60.0000 mm, 15.0000 mm): Footprint C1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(4.0000 mm, 15.0000 mm): Footprint J1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(78.6000 mm, 40.0000 mm): Footprint Y1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "message": "The current configuration does not include the library 'Synthetic'.",
+   "details": [
+    "@(38.0000 mm, 15.0000 mm): Footprint T1"
+   ]
+  },
+  {
+   "type": "copper_edge_clearance",
+   "message": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4750 mm)",
+   "details": [
+    "Rule: board setup constraints edge; Severity: error",
+    "@(0.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(4.0000 mm, 0.6000 mm): Track [AC_L] on F.Cu, length 5.0000 mm"
+   ]
+  },
+  {
+   "type": "copper_edge_clearance",
+   "message": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4750 mm)",
+   "details": [
+    "Rule: board setup constraints edge; Severity: error",
+    "@(0.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(9.0000 mm, 0.6000 mm): Track [AC_L] on F.Cu, length 9.4000 mm"
+   ]
+  },
+  {
+   "type": "copper_edge_clearance",
+   "message": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4750 mm)",
+   "details": [
+    "Rule: board setup constraints edge; Severity: error",
+    "@(0.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(4.0000 mm, 9.9200 mm): Track [AC_L] on F.Cu, length 9.3200 mm"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "message": "Silkscreen clipped by board edge",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(80.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(74.0000 mm, 52.0000 mm): Value 'Antenna_keepout_marker' of AE1"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "message": "Silkscreen clipped by board edge",
+   "details": [
+    "Rule: board setup constraints silk; Severity: warning",
+    "@(0.0000 mm, 60.0000 mm): Line on Edge.Cuts",
+    "@(4.0000 mm, 15.0000 mm): Value '230VAC_IN' of J1"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "message": "Track has unconnected end",
+   "details": [
+    "@(33.0000 mm, 12.0000 mm): Track [HV_DC+] on F.Cu, length 8.5000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "message": "Track has unconnected end",
+   "details": [
+    "@(33.0000 mm, 18.0000 mm): Track [SW_PRI] on F.Cu, length 5.0000 mm"
+   ]
+  },
+  {
+   "type": "via_dangling",
+   "message": "Via is not connected or connected on only one layer",
+   "details": [
+    "@(60.0000 mm, 20.0000 mm): Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "message": "Track has unconnected end",
+   "details": [
+    "@(35.5000 mm, 24.7300 mm): Track [FB_PRI] on F.Cu, length 3.5000 mm"
+   ]
+  },
+  {
+   "type": "track_dangling",
+   "message": "Track has unconnected end",
+   "details": [
+    "@(40.5000 mm, 24.7300 mm): Track [FB_SEC] on F.Cu, length 3.5000 mm"
+   ]
+  },
+  {
+   "type": "isolated_copper",
+   "message": "Isolated copper fill",
+   "details": [
+    "@(45.0000 mm, 1.0000 mm): Zone [GND] on B.Cu",
+    "** Found 18 unconnected pads **"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(20.0000 mm, 17.5000 mm): PTH pad 2 [AC_N] of RV1",
+    "@(24.0000 mm, 16.5000 mm): Pad 2 [AC_N] of BR1 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(4.0000 mm, 15.0000 mm): PTH pad 2 [AC_N] of J1",
+    "@(20.0000 mm, 17.5000 mm): PTH pad 2 [AC_N] of RV1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(20.0000 mm, 12.5000 mm): PTH pad 1 [AC_L_F] of RV1",
+    "@(24.0000 mm, 13.5000 mm): Pad 1 [AC_L_F] of BR1 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(28.0000 mm, 16.5000 mm): Pad 4 [HV_GND] of BR1 on F.Cu",
+    "@(35.5000 mm, 27.2700 mm): Pad 2 [HV_GND] of U3 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(43.0000 mm, 12.0000 mm): Track [SEC_24V] on F.Cu, length 5.6886 mm",
+    "@(60.0000 mm, 13.5000 mm): Pad 1 [SEC_24V] of C1 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(55.4000 mm, 13.0000 mm): Pad 5 [GND] of U1 on F.Cu",
+    "@(52.0000 mm, 13.0000 mm): Pad 3 [GND] of U1 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(60.0000 mm, 20.0000 mm): Via [GND] on F.Cu - B.Cu",
+    "@(60.0000 mm, 16.5000 mm): Pad 2 [GND] of C1 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(62.0000 mm, 37.0000 mm): Pad 2 [GND] of D1 on F.Cu",
+    "@(58.0000 mm, 39.0000 mm): Pad 1 [GND] of U2 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(60.0000 mm, 16.5000 mm): Pad 2 [GND] of C1 on F.Cu",
+    "@(55.4000 mm, 13.0000 mm): Pad 5 [GND] of U1 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(66.8000 mm, 30.0000 mm): Pad 2 [GND] of C2 on F.Cu",
+    "@(62.0000 mm, 37.0000 mm): Pad 2 [GND] of D1 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(43.0000 mm, 18.0000 mm): PTH pad 4 [GND] of T1",
+    "@(40.5000 mm, 27.2700 mm): Pad 4 [GND] of U3 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(52.0000 mm, 13.0000 mm): Pad 3 [GND] of U1 on F.Cu",
+    "@(43.0000 mm, 18.0000 mm): PTH pad 4 [GND] of T1"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(66.8000 mm, 30.0000 mm): Pad 2 [GND] of C2 on F.Cu",
+    "@(60.0000 mm, 20.0000 mm): Via [GND] on F.Cu - B.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(78.6000 mm, 41.1000 mm): Pad 2 [GND] of Y1 on F.Cu",
+    "@(66.8000 mm, 30.0000 mm): Pad 2 [GND] of C2 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(37.0000 mm, 57.0000 mm): Pad 3 [GND] of J2 on F.Cu",
+    "@(58.0000 mm, 39.0000 mm): Pad 1 [GND] of U2 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(58.0000 mm, 41.0000 mm): Pad 2 [+3V3] of U2 on F.Cu",
+    "@(65.2000 mm, 30.0000 mm): Pad 1 [+3V3] of C2 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(39.0000 mm, 47.0000 mm): Track [USB_DP] on F.Cu, length 19.4165 mm",
+    "@(61.0000 mm, 37.0000 mm): Pad 1 [USB_DP] of D1 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "message": "Missing connection between items",
+   "details": [
+    "@(41.0000 mm, 49.0000 mm): Track [USB_DN] on F.Cu, length 17.4642 mm",
+    "@(63.0000 mm, 37.0000 mm): Pad 3 [USB_DN] of D1 on F.Cu",
+    "** Found 0 Footprint errors **",
+    "** End of Report **"
+   ]
+  }
+ ],
+ "source_unmodified": true,
+ "note": "Fabrication/electrical design-rule result only. Not evidence of CE conformity."
+}
